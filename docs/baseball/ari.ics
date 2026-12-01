@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:espn-401893766@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270325T201000Z
 DTEND:20270325T231000Z
 SUMMARY:Diamondbacks @ Padres
@@ -23,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893780@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270327T014000Z
 DTEND:20270327T044000Z
 SUMMARY:Diamondbacks @ Padres
@@ -36,7 +36,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893786@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270328T004000Z
 DTEND:20270328T034000Z
 SUMMARY:Diamondbacks @ Padres
@@ -49,7 +49,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893801@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270328T201000Z
 DTEND:20270328T231000Z
 SUMMARY:Diamondbacks @ Padres
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893813@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Diamondbacks @ Giants
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893828@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Diamondbacks @ Giants
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893842@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Diamondbacks @ Giants
@@ -101,85 +101,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893869@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
+DTSTAMP:20261201T033339Z
+DTSTART:20270403T014000Z
+DTEND:20270403T044000Z
 SUMMARY:Marlins @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893883@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
+DTSTAMP:20261201T033339Z
+DTSTART:20270404T001000Z
+DTEND:20270404T031000Z
 SUMMARY:Marlins @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893898@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270405
+DTSTAMP:20261201T033339Z
+DTSTART:20270404T201000Z
+DTEND:20270404T231000Z
 SUMMARY:Marlins @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893911@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270405
-DTEND;VALUE=DATE:20270406
+DTSTAMP:20261201T033339Z
+DTSTART:20270406T014000Z
+DTEND:20270406T044000Z
 SUMMARY:Dodgers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893925@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270406
-DTEND;VALUE=DATE:20270407
+DTSTAMP:20261201T033339Z
+DTSTART:20270407T014000Z
+DTEND:20270407T044000Z
 SUMMARY:Dodgers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893940@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
+DTSTAMP:20261201T033339Z
+DTSTART:20270407T194000Z
+DTEND:20270407T224000Z
 SUMMARY:Dodgers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893955@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270409T230500Z
 DTEND:20270410T020500Z
 SUMMARY:Diamondbacks @ Yankees
@@ -192,7 +192,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893970@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270410T173500Z
 DTEND:20270410T203500Z
 SUMMARY:Diamondbacks @ Yankees
@@ -205,7 +205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893985@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270411T173500Z
 DTEND:20270411T203500Z
 SUMMARY:Diamondbacks @ Yankees
@@ -218,124 +218,124 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894004@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270413
-DTEND;VALUE=DATE:20270414
+DTSTAMP:20261201T033339Z
+DTSTART:20270413T224000Z
+DTEND:20270414T014000Z
 SUMMARY:Diamondbacks @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894019@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
+DTSTAMP:20261201T033339Z
+DTSTART:20270414T224000Z
+DTEND:20270415T014000Z
 SUMMARY:Diamondbacks @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894034@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270416
+DTSTAMP:20261201T033339Z
+DTSTART:20270415T164000Z
+DTEND:20270415T194000Z
 SUMMARY:Diamondbacks @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894058@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270417
+DTSTAMP:20261201T033339Z
+DTSTART:20270417T014000Z
+DTEND:20270417T044000Z
 SUMMARY:Padres @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894073@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
+DTSTAMP:20261201T033339Z
+DTSTART:20270418T001000Z
+DTEND:20270418T031000Z
 SUMMARY:Padres @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894088@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270418
-DTEND;VALUE=DATE:20270419
+DTSTAMP:20261201T033339Z
+DTSTART:20270418T201000Z
+DTEND:20270418T231000Z
 SUMMARY:Padres @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894093@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270419
-DTEND;VALUE=DATE:20270420
+DTSTAMP:20261201T033339Z
+DTSTART:20270420T014000Z
+DTEND:20270420T044000Z
 SUMMARY:Cubs @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894102@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270421
+DTSTAMP:20261201T033339Z
+DTSTART:20270421T014000Z
+DTEND:20270421T044000Z
 SUMMARY:Cubs @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894117@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
+DTSTAMP:20261201T033339Z
+DTSTART:20270421T194000Z
+DTEND:20270421T224000Z
 SUMMARY:Cubs @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894141@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270423T224000Z
 DTEND:20270424T014000Z
 SUMMARY:Diamondbacks @ Phillies
@@ -348,7 +348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894156@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270424T170500Z
 DTEND:20270424T200500Z
 SUMMARY:Diamondbacks @ Phillies
@@ -361,7 +361,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894171@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270425T173500Z
 DTEND:20270425T203500Z
 SUMMARY:Diamondbacks @ Phillies
@@ -374,7 +374,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894187@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270426T170500Z
 DTEND:20270426T200500Z
 SUMMARY:Diamondbacks @ Phillies
@@ -387,163 +387,163 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894198@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270427
-DTEND;VALUE=DATE:20270428
+DTSTAMP:20261201T033339Z
+DTSTART:20270427T224000Z
+DTEND:20270428T014000Z
 SUMMARY:Diamondbacks @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894213@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270428
-DTEND;VALUE=DATE:20270429
+DTSTAMP:20261201T033339Z
+DTSTART:20270428T224000Z
+DTEND:20270429T014000Z
 SUMMARY:Diamondbacks @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894227@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270429
-DTEND;VALUE=DATE:20270430
+DTSTAMP:20261201T033339Z
+DTSTART:20270429T171000Z
+DTEND:20270429T201000Z
 SUMMARY:Diamondbacks @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894238@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
+DTSTAMP:20261201T033339Z
+DTSTART:20270501T014000Z
+DTEND:20270501T044000Z
 SUMMARY:Guardians @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894253@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
+DTSTAMP:20261201T033339Z
+DTSTART:20270502T001000Z
+DTEND:20270502T031000Z
 SUMMARY:Guardians @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894268@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
+DTSTAMP:20261201T033339Z
+DTSTART:20270502T201000Z
+DTEND:20270502T231000Z
 SUMMARY:Guardians @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894278@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270503
-DTEND;VALUE=DATE:20270504
+DTSTAMP:20261201T033339Z
+DTSTART:20270504T014000Z
+DTEND:20270504T044000Z
 SUMMARY:Orioles @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894291@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270504
-DTEND;VALUE=DATE:20270505
+DTSTAMP:20261201T033339Z
+DTSTART:20270505T014000Z
+DTEND:20270505T044000Z
 SUMMARY:Orioles @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894306@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
+DTSTAMP:20261201T033339Z
+DTSTART:20270505T194000Z
+DTEND:20270505T224000Z
 SUMMARY:Orioles @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894343@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270507
-DTEND;VALUE=DATE:20270508
+DTSTAMP:20261201T033339Z
+DTSTART:20270508T014000Z
+DTEND:20270508T044000Z
 SUMMARY:Rangers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894358@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270509
+DTSTAMP:20261201T033339Z
+DTSTART:20270508T231500Z
+DTEND:20270509T021500Z
 SUMMARY:Rangers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894373@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270509
-DTEND;VALUE=DATE:20270510
+DTSTAMP:20261201T033339Z
+DTSTART:20270509T201000Z
+DTEND:20270509T231000Z
 SUMMARY:Rangers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894381@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270511T224000Z
 DTEND:20270512T014000Z
 SUMMARY:Diamondbacks @ Reds
@@ -556,7 +556,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894396@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270512T224000Z
 DTEND:20270513T014000Z
 SUMMARY:Diamondbacks @ Reds
@@ -569,7 +569,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894411@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270513T164000Z
 DTEND:20270513T194000Z
 SUMMARY:Diamondbacks @ Reds
@@ -582,7 +582,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894423@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270514T231500Z
 DTEND:20270515T021500Z
 SUMMARY:Diamondbacks @ Braves
@@ -595,7 +595,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894438@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270515T231500Z
 DTEND:20270516T021500Z
 SUMMARY:Diamondbacks @ Braves
@@ -608,7 +608,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894453@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270516T173500Z
 DTEND:20270516T203500Z
 SUMMARY:Diamondbacks @ Braves
@@ -621,98 +621,98 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894476@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270517
-DTEND;VALUE=DATE:20270518
+DTSTAMP:20261201T033339Z
+DTSTART:20270518T014000Z
+DTEND:20270518T044000Z
 SUMMARY:Mariners @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894487@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270518
-DTEND;VALUE=DATE:20270519
+DTSTAMP:20261201T033339Z
+DTSTART:20270519T014000Z
+DTEND:20270519T044000Z
 SUMMARY:Mariners @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894502@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
+DTSTAMP:20261201T033339Z
+DTSTART:20270520T014000Z
+DTEND:20270520T044000Z
 SUMMARY:Mariners @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894511@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270520
-DTEND;VALUE=DATE:20270521
+DTSTAMP:20261201T033339Z
+DTSTART:20270521T014000Z
+DTEND:20270521T044000Z
 SUMMARY:Rockies @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894521@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270522
+DTSTAMP:20261201T033339Z
+DTSTART:20270522T014000Z
+DTEND:20270522T044000Z
 SUMMARY:Rockies @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894536@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270523
+DTSTAMP:20261201T033339Z
+DTSTART:20270522T201000Z
+DTEND:20270522T231000Z
 SUMMARY:Rockies @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894551@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270523
-DTEND;VALUE=DATE:20270524
+DTSTAMP:20261201T033339Z
+DTSTART:20270523T201000Z
+DTEND:20270523T231000Z
 SUMMARY:Rockies @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894563@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:Diamondbacks @ Dodgers
@@ -725,7 +725,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894572@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Diamondbacks @ Dodgers
@@ -738,7 +738,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894587@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Diamondbacks @ Dodgers
@@ -751,7 +751,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894609@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270528T234000Z
 DTEND:20270529T024000Z
 SUMMARY:Diamondbacks @ Brewers
@@ -764,7 +764,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894624@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270529T201000Z
 DTEND:20270529T231000Z
 SUMMARY:Diamondbacks @ Brewers
@@ -777,7 +777,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894639@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270530T181000Z
 DTEND:20270530T211000Z
 SUMMARY:Diamondbacks @ Brewers
@@ -790,124 +790,124 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894656@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270531
-DTEND;VALUE=DATE:20270601
+DTSTAMP:20261201T033339Z
+DTSTART:20270601T001000Z
+DTEND:20270601T031000Z
 SUMMARY:Reds @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894671@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
+DTSTAMP:20261201T033339Z
+DTSTART:20270602T014000Z
+DTEND:20270602T044000Z
 SUMMARY:Reds @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894686@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270602
-DTEND;VALUE=DATE:20270603
+DTSTAMP:20261201T033339Z
+DTSTART:20270602T194000Z
+DTEND:20270602T224000Z
 SUMMARY:Reds @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894713@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270604
-DTEND;VALUE=DATE:20270605
+DTSTAMP:20261201T033339Z
+DTSTART:20270605T014000Z
+DTEND:20270605T044000Z
 SUMMARY:Giants @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894728@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270605
-DTEND;VALUE=DATE:20270606
+DTSTAMP:20261201T033339Z
+DTSTART:20270605T233500Z
+DTEND:20270606T023500Z
 SUMMARY:Giants @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894742@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270606
-DTEND;VALUE=DATE:20270607
+DTSTAMP:20261201T033339Z
+DTSTART:20270606T201000Z
+DTEND:20270606T231000Z
 SUMMARY:Giants @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894759@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270608
-DTEND;VALUE=DATE:20270609
+DTSTAMP:20261201T033339Z
+DTSTART:20270608T230700Z
+DTEND:20270609T020700Z
 SUMMARY:Diamondbacks @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894774@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
+DTSTAMP:20261201T033339Z
+DTSTART:20270609T230700Z
+DTEND:20270610T020700Z
 SUMMARY:Diamondbacks @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894788@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270610
-DTEND;VALUE=DATE:20270611
+DTSTAMP:20261201T033339Z
+DTSTART:20270610T230700Z
+DTEND:20270611T020700Z
 SUMMARY:Diamondbacks @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894796@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270611T230500Z
 DTEND:20270612T020500Z
 SUMMARY:Diamondbacks @ Nationals
@@ -920,7 +920,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894811@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270612T200500Z
 DTEND:20270612T230500Z
 SUMMARY:Diamondbacks @ Nationals
@@ -933,7 +933,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894826@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270613T173500Z
 DTEND:20270613T203500Z
 SUMMARY:Diamondbacks @ Nationals
@@ -946,85 +946,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894840@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270615
+DTSTAMP:20261201T033339Z
+DTSTART:20270615T014000Z
+DTEND:20270615T044000Z
 SUMMARY:Braves @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894853@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270615
-DTEND;VALUE=DATE:20270616
+DTSTAMP:20261201T033339Z
+DTSTART:20270616T014000Z
+DTEND:20270616T044000Z
 SUMMARY:Braves @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894868@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270617
+DTSTAMP:20261201T033339Z
+DTSTART:20270616T194000Z
+DTEND:20270616T224000Z
 SUMMARY:Braves @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894891@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270618
-DTEND;VALUE=DATE:20270619
+DTSTAMP:20261201T033339Z
+DTSTART:20270619T014000Z
+DTEND:20270619T044000Z
 SUMMARY:Red Sox @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894906@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270619
-DTEND;VALUE=DATE:20270620
+DTSTAMP:20261201T033339Z
+DTSTART:20270620T021000Z
+DTEND:20270620T051000Z
 SUMMARY:Red Sox @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894921@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270620
-DTEND;VALUE=DATE:20270621
+DTSTAMP:20261201T033339Z
+DTSTART:20270620T201000Z
+DTEND:20270620T231000Z
 SUMMARY:Red Sox @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894933@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270622T004000Z
 DTEND:20270622T034000Z
 SUMMARY:Diamondbacks @ Rockies
@@ -1037,7 +1037,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894945@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270623T004000Z
 DTEND:20270623T034000Z
 SUMMARY:Diamondbacks @ Rockies
@@ -1050,7 +1050,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894961@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270623T191000Z
 DTEND:20270623T221000Z
 SUMMARY:Diamondbacks @ Rockies
@@ -1063,140 +1063,137 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894982@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270625
-DTEND;VALUE=DATE:20270626
+DTSTAMP:20261201T033339Z
+DTSTART:20270626T014000Z
+DTEND:20270626T044000Z
 SUMMARY:Diamondbacks @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894997@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270626
-DTEND;VALUE=DATE:20270627
+DTSTAMP:20261201T033339Z
+DTSTART:20270627T020500Z
+DTEND:20270627T050500Z
 SUMMARY:Diamondbacks @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895012@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270627
-DTEND;VALUE=DATE:20270628
+DTSTAMP:20261201T033339Z
+DTSTART:20270627T200500Z
+DTEND:20270627T230500Z
 SUMMARY:Diamondbacks @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895029@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270628
-DTEND;VALUE=DATE:20270629
+DTSTAMP:20261201T033339Z
+DTSTART:20270629T014000Z
+DTEND:20270629T044000Z
 SUMMARY:Mets @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895044@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270629
-DTEND;VALUE=DATE:20270630
+DTSTAMP:20261201T033339Z
+DTSTART:20270630T014000Z
+DTEND:20270630T044000Z
 SUMMARY:Mets @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895059@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270701
+DTSTAMP:20261201T033339Z
+DTSTART:20270630T194000Z
+DTEND:20270630T224000Z
 SUMMARY:Mets @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895076@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270701
-DTEND;VALUE=DATE:20270702
+DTSTAMP:20261201T033339Z
+DTSTART:20270702T014000Z
+DTEND:20270702T044000Z
 SUMMARY:Giants @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895089@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270702
-DTEND;VALUE=DATE:20270703
+DTSTAMP:20261201T033339Z
+DTSTART:20270703T014000Z
+DTEND:20270703T044000Z
 SUMMARY:Giants @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895104@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270703
-DTEND;VALUE=DATE:20270704
+DTSTAMP:20261201T033339Z
+DTSTART:20270704T011000Z
+DTEND:20270704T041000Z
 SUMMARY:Giants @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895119@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270704
-DTEND;VALUE=DATE:20270705
+DTSTAMP:20261201T033339Z
+DTSTART:20270704T201000Z
+DTEND:20270704T231000Z
 SUMMARY:Giants @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895128@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270706T234500Z
 DTEND:20270707T024500Z
 SUMMARY:Diamondbacks @ Cardinals
@@ -1209,7 +1206,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895143@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270707T234500Z
 DTEND:20270708T024500Z
 SUMMARY:Diamondbacks @ Cardinals
@@ -1222,7 +1219,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895158@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270708T234500Z
 DTEND:20270709T024500Z
 SUMMARY:Diamondbacks @ Cardinals
@@ -1235,7 +1232,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895172@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:Diamondbacks @ White Sox
@@ -1248,7 +1245,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895187@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:Diamondbacks @ White Sox
@@ -1261,7 +1258,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895203@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:Diamondbacks @ White Sox
@@ -1274,124 +1271,124 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895223@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270716
-DTEND;VALUE=DATE:20270717
+DTSTAMP:20261201T033339Z
+DTSTART:20270717T014000Z
+DTEND:20270717T044000Z
 SUMMARY:Rockies @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895238@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270717
-DTEND;VALUE=DATE:20270718
+DTSTAMP:20261201T033339Z
+DTSTART:20270718T001000Z
+DTEND:20270718T031000Z
 SUMMARY:Rockies @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895253@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270718
-DTEND;VALUE=DATE:20270719
+DTSTAMP:20261201T033339Z
+DTSTART:20270718T201000Z
+DTEND:20270718T231000Z
 SUMMARY:Rockies @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895275@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270719
-DTEND;VALUE=DATE:20270720
+DTSTAMP:20261201T033339Z
+DTSTART:20270720T014000Z
+DTEND:20270720T044000Z
 SUMMARY:Cardinals @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895290@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270720
-DTEND;VALUE=DATE:20270721
+DTSTAMP:20261201T033339Z
+DTSTART:20270721T014000Z
+DTEND:20270721T044000Z
 SUMMARY:Cardinals @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895305@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270721
-DTEND;VALUE=DATE:20270722
+DTSTAMP:20261201T033339Z
+DTSTART:20270721T194000Z
+DTEND:20270721T224000Z
 SUMMARY:Cardinals @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895315@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270723
-DTEND;VALUE=DATE:20270724
+DTSTAMP:20261201T033339Z
+DTSTART:20270723T224000Z
+DTEND:20270724T014000Z
 SUMMARY:Diamondbacks @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895330@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270724
-DTEND;VALUE=DATE:20270725
+DTSTAMP:20261201T033339Z
+DTSTART:20270724T224000Z
+DTEND:20270725T014000Z
 SUMMARY:Diamondbacks @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895345@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270725
-DTEND;VALUE=DATE:20270726
+DTSTAMP:20261201T033339Z
+DTSTART:20270725T173500Z
+DTEND:20270725T203500Z
 SUMMARY:Diamondbacks @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895371@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270726T231000Z
 DTEND:20270727T021000Z
 SUMMARY:Diamondbacks @ Mets
@@ -1404,7 +1401,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895386@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270727T231000Z
 DTEND:20270728T021000Z
 SUMMARY:Diamondbacks @ Mets
@@ -1417,7 +1414,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895401@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270728T171000Z
 DTEND:20270728T201000Z
 SUMMARY:Diamondbacks @ Mets
@@ -1430,7 +1427,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895413@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270731T001000Z
 DTEND:20270731T031000Z
 SUMMARY:Diamondbacks @ Rangers
@@ -1443,7 +1440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895428@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270731T231000Z
 DTEND:20270801T021000Z
 SUMMARY:Diamondbacks @ Rangers
@@ -1456,7 +1453,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895443@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270801T184000Z
 DTEND:20270801T214000Z
 SUMMARY:Diamondbacks @ Rangers
@@ -1469,85 +1466,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895462@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270802
-DTEND;VALUE=DATE:20270803
+DTSTAMP:20261201T033339Z
+DTSTART:20270803T014000Z
+DTEND:20270803T044000Z
 SUMMARY:Rays @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895476@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270803
-DTEND;VALUE=DATE:20270804
+DTSTAMP:20261201T033339Z
+DTSTART:20270804T014000Z
+DTEND:20270804T044000Z
 SUMMARY:Rays @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895491@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270804
-DTEND;VALUE=DATE:20270805
+DTSTAMP:20261201T033339Z
+DTSTART:20270804T194000Z
+DTEND:20270804T224000Z
 SUMMARY:Rays @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895510@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270806
-DTEND;VALUE=DATE:20270807
+DTSTAMP:20261201T033339Z
+DTSTART:20270807T014000Z
+DTEND:20270807T044000Z
 SUMMARY:Astros @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895525@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270807
-DTEND;VALUE=DATE:20270808
+DTSTAMP:20261201T033339Z
+DTSTART:20270807T231500Z
+DTEND:20270808T021500Z
 SUMMARY:Astros @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895540@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270808
-DTEND;VALUE=DATE:20270809
+DTSTAMP:20261201T033339Z
+DTSTART:20270808T201000Z
+DTEND:20270808T231000Z
 SUMMARY:Astros @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895548@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270810T014000Z
 DTEND:20270810T044000Z
 SUMMARY:Diamondbacks @ Padres
@@ -1560,7 +1557,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895560@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270811T014000Z
 DTEND:20270811T044000Z
 SUMMARY:Diamondbacks @ Padres
@@ -1573,7 +1570,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895575@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270811T201000Z
 DTEND:20270811T231000Z
 SUMMARY:Diamondbacks @ Padres
@@ -1586,59 +1583,59 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895592@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270812
-DTEND;VALUE=DATE:20270813
+DTSTAMP:20261201T033339Z
+DTSTART:20270813T021000Z
+DTEND:20270813T051000Z
 SUMMARY:Brewers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895600@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270813
-DTEND;VALUE=DATE:20270814
+DTSTAMP:20261201T033339Z
+DTSTART:20270814T014000Z
+DTEND:20270814T044000Z
 SUMMARY:Brewers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895615@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270814
-DTEND;VALUE=DATE:20270815
+DTSTAMP:20261201T033339Z
+DTSTART:20270815T001000Z
+DTEND:20270815T031000Z
 SUMMARY:Brewers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895630@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270815
-DTEND;VALUE=DATE:20270816
+DTSTAMP:20261201T033339Z
+DTSTART:20270815T201000Z
+DTEND:20270815T231000Z
 SUMMARY:Brewers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895641@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270817
 SUMMARY:Diamondbacks @ Cubs
@@ -1651,7 +1648,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895653@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Diamondbacks @ Cubs
@@ -1664,7 +1661,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895668@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Diamondbacks @ Cubs
@@ -1677,7 +1674,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895690@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270821T004000Z
 DTEND:20270821T034000Z
 SUMMARY:Diamondbacks @ Rockies
@@ -1690,7 +1687,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895705@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270822T001000Z
 DTEND:20270822T031000Z
 SUMMARY:Diamondbacks @ Rockies
@@ -1703,7 +1700,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895720@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270822T191000Z
 DTEND:20270822T221000Z
 SUMMARY:Diamondbacks @ Rockies
@@ -1716,85 +1713,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895742@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270823
-DTEND;VALUE=DATE:20270824
+DTSTAMP:20261201T033339Z
+DTSTART:20270824T014000Z
+DTEND:20270824T044000Z
 SUMMARY:Nationals @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895757@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270824
-DTEND;VALUE=DATE:20270825
+DTSTAMP:20261201T033339Z
+DTSTART:20270825T014000Z
+DTEND:20270825T044000Z
 SUMMARY:Nationals @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895772@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270825
-DTEND;VALUE=DATE:20270826
+DTSTAMP:20261201T033339Z
+DTSTART:20270825T194000Z
+DTEND:20270825T224000Z
 SUMMARY:Nationals @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895791@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270827
-DTEND;VALUE=DATE:20270828
+DTSTAMP:20261201T033339Z
+DTSTART:20270828T014000Z
+DTEND:20270828T044000Z
 SUMMARY:Phillies @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895806@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270828
-DTEND;VALUE=DATE:20270829
+DTSTAMP:20261201T033339Z
+DTSTART:20270829T021000Z
+DTEND:20270829T051000Z
 SUMMARY:Phillies @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895821@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270829
-DTEND;VALUE=DATE:20270830
+DTSTAMP:20261201T033339Z
+DTSTART:20270829T201000Z
+DTEND:20270829T231000Z
 SUMMARY:Phillies @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895834@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270831T234000Z
 DTEND:20270901T024000Z
 SUMMARY:Diamondbacks @ Twins
@@ -1807,7 +1804,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895849@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270901T234000Z
 DTEND:20270902T024000Z
 SUMMARY:Diamondbacks @ Twins
@@ -1820,7 +1817,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895864@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270902T174000Z
 DTEND:20270902T204000Z
 SUMMARY:Diamondbacks @ Twins
@@ -1833,9 +1830,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895872@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270903T223800Z
-DTEND:20270904T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270904T013800Z
+DTEND:20270904T043800Z
 SUMMARY:Diamondbacks @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -1846,9 +1843,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895887@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270904T223800Z
-DTEND:20270905T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270905T013800Z
+DTEND:20270905T043800Z
 SUMMARY:Diamondbacks @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -1859,7 +1856,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895902@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270905T200700Z
 DTEND:20270905T230700Z
 SUMMARY:Diamondbacks @ Angels
@@ -1872,85 +1869,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895927@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270906
-DTEND;VALUE=DATE:20270907
+DTSTAMP:20261201T033339Z
+DTSTART:20270906T201000Z
+DTEND:20270906T231000Z
 SUMMARY:Pirates @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895942@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270907
-DTEND;VALUE=DATE:20270908
+DTSTAMP:20261201T033339Z
+DTSTART:20270908T014000Z
+DTEND:20270908T044000Z
 SUMMARY:Pirates @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895957@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270908
-DTEND;VALUE=DATE:20270909
+DTSTAMP:20261201T033339Z
+DTSTART:20270908T194000Z
+DTEND:20270908T224000Z
 SUMMARY:Pirates @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895970@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
+DTSTAMP:20261201T033339Z
+DTSTART:20270911T014000Z
+DTEND:20270911T044000Z
 SUMMARY:Royals @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895985@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270911
-DTEND;VALUE=DATE:20270912
+DTSTAMP:20261201T033339Z
+DTSTART:20270912T001000Z
+DTEND:20270912T031000Z
 SUMMARY:Royals @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896000@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270912
-DTEND;VALUE=DATE:20270913
+DTSTAMP:20261201T033339Z
+DTSTART:20270912T201000Z
+DTEND:20270912T231000Z
 SUMMARY:Royals @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896010@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270914
 SUMMARY:Diamondbacks @ Giants
@@ -1963,7 +1960,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896017@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Diamondbacks @ Giants
@@ -1976,7 +1973,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896032@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Diamondbacks @ Giants
@@ -1989,7 +1986,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896047@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Diamondbacks @ Dodgers
@@ -2002,7 +1999,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896061@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:Diamondbacks @ Dodgers
@@ -2015,7 +2012,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896076@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:Diamondbacks @ Dodgers
@@ -2028,7 +2025,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896091@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:Diamondbacks @ Dodgers
@@ -2041,80 +2038,80 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896117@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270921
-DTEND;VALUE=DATE:20270922
+DTSTAMP:20261201T033339Z
+DTSTART:20270922T014000Z
+DTEND:20270922T044000Z
 SUMMARY:Padres @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896132@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270922
-DTEND;VALUE=DATE:20270923
+DTSTAMP:20261201T033339Z
+DTSTART:20270923T014000Z
+DTEND:20270923T044000Z
 SUMMARY:Padres @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896145@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270923
-DTEND;VALUE=DATE:20270924
+DTSTAMP:20261201T033339Z
+DTSTART:20270924T011000Z
+DTEND:20270924T041000Z
 SUMMARY:Padres @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896155@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270924
-DTEND;VALUE=DATE:20270925
+DTSTAMP:20261201T033339Z
+DTSTART:20270925T014000Z
+DTEND:20270925T044000Z
 SUMMARY:Dodgers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896170@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270925
-DTEND;VALUE=DATE:20270926
+DTSTAMP:20261201T033339Z
+DTSTART:20270926T001000Z
+DTEND:20270926T031000Z
 SUMMARY:Dodgers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896185@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270926
-DTEND;VALUE=DATE:20270927
+DTSTAMP:20261201T033339Z
+DTSTART:20270926T191000Z
+DTEND:20270926T221000Z
 SUMMARY:Dodgers @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

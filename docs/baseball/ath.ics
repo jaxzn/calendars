@@ -10,46 +10,46 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:espn-401893767@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270325
-DTEND;VALUE=DATE:20270326
+DTSTAMP:20261201T033339Z
+DTSTART:20270325T201200Z
+DTEND:20270325T231200Z
 SUMMARY:Athletics @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893781@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270326
-DTEND;VALUE=DATE:20270327
+DTSTAMP:20261201T033339Z
+DTSTART:20270326T224000Z
+DTEND:20270327T014000Z
 SUMMARY:Athletics @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893787@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270327
-DTEND;VALUE=DATE:20270328
+DTSTAMP:20261201T033339Z
+DTSTART:20270327T173500Z
+DTEND:20270327T203500Z
 SUMMARY:Athletics @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893814@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270329T230500Z
 DTEND:20270330T020500Z
 SUMMARY:Athletics @ Yankees
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893829@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270330T230500Z
 DTEND:20270331T020500Z
 SUMMARY:Athletics @ Yankees
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893843@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Athletics @ Yankees
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893856@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270401T211000Z
 DTEND:20270402T001000Z
 SUMMARY:Athletics @ Rangers
@@ -101,7 +101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893864@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270403T001000Z
 DTEND:20270403T031000Z
 SUMMARY:Athletics @ Rangers
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893876@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270403T231000Z
 DTEND:20270404T021000Z
 SUMMARY:Athletics @ Rangers
@@ -127,7 +127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893891@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270404T184000Z
 DTEND:20270404T214000Z
 SUMMARY:Athletics @ Rangers
@@ -140,91 +140,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893907@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270405
-DTEND;VALUE=DATE:20270406
+DTSTAMP:20261201T033339Z
+DTSTART:20270406T014000Z
+DTEND:20270406T044000Z
 SUMMARY:Cubs @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893920@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270406
-DTEND;VALUE=DATE:20270407
+DTSTAMP:20261201T033339Z
+DTSTART:20270407T014000Z
+DTEND:20270407T044000Z
 SUMMARY:Cubs @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893935@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
+DTSTAMP:20261201T033339Z
+DTSTART:20270407T193500Z
+DTEND:20270407T223500Z
 SUMMARY:Cubs @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893958@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
+DTSTAMP:20261201T033339Z
+DTSTART:20270410T014000Z
+DTEND:20270410T044000Z
 SUMMARY:White Sox @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893973@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270411
+DTSTAMP:20261201T033339Z
+DTSTART:20270410T200500Z
+DTEND:20270410T230500Z
 SUMMARY:White Sox @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893988@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
+DTSTAMP:20261201T033339Z
+DTSTART:20270411T200500Z
+DTEND:20270411T230500Z
 SUMMARY:White Sox @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894005@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270413T234000Z
 DTEND:20270414T024000Z
 SUMMARY:Athletics @ Royals
@@ -237,7 +231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894020@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270414T234000Z
 DTEND:20270415T024000Z
 SUMMARY:Athletics @ Royals
@@ -250,7 +244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894035@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270415T181000Z
 DTEND:20270415T211000Z
 SUMMARY:Athletics @ Royals
@@ -263,144 +257,137 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894048@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270417
+DTSTAMP:20261201T033339Z
+DTSTART:20270416T230700Z
+DTEND:20270417T020700Z
 SUMMARY:Athletics @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894063@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
+DTSTAMP:20261201T033339Z
+DTSTART:20270417T190700Z
+DTEND:20270417T220700Z
 SUMMARY:Athletics @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894078@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270418
-DTEND;VALUE=DATE:20270419
+DTSTAMP:20261201T033339Z
+DTSTART:20270418T173700Z
+DTEND:20270418T203700Z
 SUMMARY:Athletics @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894100@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270419
-DTEND;VALUE=DATE:20270420
+DTSTAMP:20261201T033339Z
+DTSTART:20270420T014000Z
+DTEND:20270420T044000Z
 SUMMARY:Mets @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894111@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270421
+DTSTAMP:20261201T033339Z
+DTSTART:20270421T014000Z
+DTEND:20270421T044000Z
 SUMMARY:Mets @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894126@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
+DTSTAMP:20261201T033339Z
+DTSTART:20270421T193500Z
+DTEND:20270421T223500Z
 SUMMARY:Mets @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894137@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270422
-DTEND;VALUE=DATE:20270423
+DTSTAMP:20261201T033339Z
+DTSTART:20270423T014000Z
+DTEND:20270423T044000Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894152@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270423
-DTEND;VALUE=DATE:20270424
+DTSTAMP:20261201T033339Z
+DTSTART:20270424T014000Z
+DTEND:20270424T044000Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894167@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270424
-DTEND;VALUE=DATE:20270425
+DTSTAMP:20261201T033339Z
+DTSTART:20270424T200500Z
+DTEND:20270424T230500Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894182@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
+DTSTAMP:20261201T033339Z
+DTSTART:20270425T200500Z
+DTEND:20270425T230500Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894199@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270427T234000Z
 DTEND:20270428T024000Z
 SUMMARY:Athletics @ Twins
@@ -413,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894214@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270428T234000Z
 DTEND:20270429T024000Z
 SUMMARY:Athletics @ Twins
@@ -426,7 +413,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894228@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270429T174000Z
 DTEND:20270429T204000Z
 SUMMARY:Athletics @ Twins
@@ -439,7 +426,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894234@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270501T004000Z
 DTEND:20270501T034000Z
 SUMMARY:Athletics @ Rockies
@@ -452,7 +439,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894249@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270502T001000Z
 DTEND:20270502T031000Z
 SUMMARY:Athletics @ Rockies
@@ -465,7 +452,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894264@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270502T191000Z
 DTEND:20270502T221000Z
 SUMMARY:Athletics @ Rockies
@@ -478,91 +465,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894281@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270503
-DTEND;VALUE=DATE:20270504
+DTSTAMP:20261201T033339Z
+DTSTART:20270504T014000Z
+DTEND:20270504T044000Z
 SUMMARY:Guardians @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894294@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270504
-DTEND;VALUE=DATE:20270505
+DTSTAMP:20261201T033339Z
+DTSTART:20270505T014000Z
+DTEND:20270505T044000Z
 SUMMARY:Guardians @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894309@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
+DTSTAMP:20261201T033339Z
+DTSTART:20270505T193500Z
+DTEND:20270505T223500Z
 SUMMARY:Guardians @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894331@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270507
-DTEND;VALUE=DATE:20270508
+DTSTAMP:20261201T033339Z
+DTSTART:20270508T014000Z
+DTEND:20270508T044000Z
 SUMMARY:Angels @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894346@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270509
+DTSTAMP:20261201T033339Z
+DTSTART:20270509T020500Z
+DTEND:20270509T050500Z
 SUMMARY:Angels @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894361@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270509
-DTEND;VALUE=DATE:20270510
+DTSTAMP:20261201T033339Z
+DTSTART:20270509T200500Z
+DTEND:20270509T230500Z
 SUMMARY:Angels @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894382@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270511T234500Z
 DTEND:20270512T024500Z
 SUMMARY:Athletics @ Cardinals
@@ -575,7 +556,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894397@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270512T234500Z
 DTEND:20270513T024500Z
 SUMMARY:Athletics @ Cardinals
@@ -588,7 +569,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894412@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270513T171500Z
 DTEND:20270513T201500Z
 SUMMARY:Athletics @ Cardinals
@@ -601,9 +582,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894424@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270514T223800Z
-DTEND:20270515T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270515T013800Z
+DTEND:20270515T043800Z
 SUMMARY:Athletics @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -614,9 +595,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894439@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270515T223800Z
-DTEND:20270516T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270516T013800Z
+DTEND:20270516T043800Z
 SUMMARY:Athletics @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -627,7 +608,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894454@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270516T200700Z
 DTEND:20270516T230700Z
 SUMMARY:Athletics @ Angels
@@ -640,345 +621,332 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894473@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270517
-DTEND;VALUE=DATE:20270518
+DTSTAMP:20261201T033339Z
+DTSTART:20270518T014000Z
+DTEND:20270518T044000Z
 SUMMARY:Twins @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894484@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270518
-DTEND;VALUE=DATE:20270519
+DTSTAMP:20261201T033339Z
+DTSTART:20270519T014000Z
+DTEND:20270519T044000Z
 SUMMARY:Twins @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894499@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
+DTSTAMP:20261201T033339Z
+DTSTART:20270519T193500Z
+DTEND:20270519T223500Z
 SUMMARY:Twins @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894512@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270520
-DTEND;VALUE=DATE:20270521
+DTSTAMP:20261201T033339Z
+DTSTART:20270521T014000Z
+DTEND:20270521T044000Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894523@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270522
+DTSTAMP:20261201T033339Z
+DTSTART:20270522T014000Z
+DTEND:20270522T044000Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894538@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270523
+DTSTAMP:20261201T033339Z
+DTSTART:20270523T020500Z
+DTEND:20270523T050500Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894553@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270523
-DTEND;VALUE=DATE:20270524
+DTSTAMP:20261201T033339Z
+DTSTART:20270523T200500Z
+DTEND:20270523T230500Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894564@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270525
+DTSTAMP:20261201T033339Z
+DTSTART:20270525T014000Z
+DTEND:20270525T044000Z
 SUMMARY:Athletics @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894573@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270525
-DTEND;VALUE=DATE:20270526
+DTSTAMP:20261201T033339Z
+DTSTART:20270526T014000Z
+DTEND:20270526T044000Z
 SUMMARY:Athletics @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894588@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270526
-DTEND;VALUE=DATE:20270527
+DTSTAMP:20261201T033339Z
+DTSTART:20270526T201000Z
+DTEND:20270526T231000Z
 SUMMARY:Athletics @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894610@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270529
+DTSTAMP:20261201T033339Z
+DTSTART:20270529T001000Z
+DTEND:20270529T031000Z
 SUMMARY:Athletics @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894625@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270529
-DTEND;VALUE=DATE:20270530
+DTSTAMP:20261201T033339Z
+DTSTART:20270529T201000Z
+DTEND:20270529T231000Z
 SUMMARY:Athletics @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894640@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270530
-DTEND;VALUE=DATE:20270531
+DTSTAMP:20261201T033339Z
+DTSTART:20270530T181000Z
+DTEND:20270530T211000Z
 SUMMARY:Athletics @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894664@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270531
-DTEND;VALUE=DATE:20270601
+DTSTAMP:20261201T033339Z
+DTSTART:20270601T020500Z
+DTEND:20270601T050500Z
 SUMMARY:Padres @ Athletics
 LOCATION:Las Vegas Ballpark\, Las Vegas\, Nevada
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Las Vegas Ballpark\, Las Vegas\
- , Nevada\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoff
- icial calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ , Nevada\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times
+  may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894679@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
+DTSTAMP:20261201T033339Z
+DTSTART:20270602T020500Z
+DTEND:20270602T050500Z
 SUMMARY:Padres @ Athletics
 LOCATION:Las Vegas Ballpark\, Las Vegas\, Nevada
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Las Vegas Ballpark\, Las Vegas\
- , Nevada\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoff
- icial calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ , Nevada\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times
+  may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894694@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270602
-DTEND;VALUE=DATE:20270603
+DTSTAMP:20261201T033339Z
+DTSTART:20270603T020500Z
+DTEND:20270603T050500Z
 SUMMARY:Padres @ Athletics
 LOCATION:Las Vegas Ballpark\, Las Vegas\, Nevada
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Las Vegas Ballpark\, Las Vegas\
- , Nevada\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoff
- icial calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ , Nevada\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times
+  may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894699@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270603
-DTEND;VALUE=DATE:20270604
+DTSTAMP:20261201T033339Z
+DTSTART:20270604T020500Z
+DTEND:20270604T050500Z
 SUMMARY:Reds @ Athletics
 LOCATION:Las Vegas Ballpark\, Las Vegas\, Nevada
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Las Vegas Ballpark\, Las Vegas\
- , Nevada\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoff
- icial calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ , Nevada\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times
+  may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894705@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270604
-DTEND;VALUE=DATE:20270605
+DTSTAMP:20261201T033339Z
+DTSTART:20270605T020500Z
+DTEND:20270605T050500Z
 SUMMARY:Reds @ Athletics
 LOCATION:Las Vegas Ballpark\, Las Vegas\, Nevada
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Las Vegas Ballpark\, Las Vegas\
- , Nevada\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoff
- icial calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ , Nevada\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times
+  may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894720@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270605
-DTEND;VALUE=DATE:20270606
+DTSTAMP:20261201T033339Z
+DTSTART:20270606T010500Z
+DTEND:20270606T040500Z
 SUMMARY:Reds @ Athletics
 LOCATION:Las Vegas Ballpark\, Las Vegas\, Nevada
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Las Vegas Ballpark\, Las Vegas\
- , Nevada\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoff
- icial calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ , Nevada\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times
+  may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894757@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270607
-DTEND;VALUE=DATE:20270608
+DTSTAMP:20261201T033339Z
+DTSTART:20270608T014000Z
+DTEND:20270608T044000Z
 SUMMARY:Rangers @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894772@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270608
-DTEND;VALUE=DATE:20270609
+DTSTAMP:20261201T033339Z
+DTSTART:20270609T014000Z
+DTEND:20270609T044000Z
 SUMMARY:Rangers @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894787@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
+DTSTAMP:20261201T033339Z
+DTSTART:20270609T193500Z
+DTEND:20270609T223500Z
 SUMMARY:Rangers @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894797@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270611
-DTEND;VALUE=DATE:20270612
+DTSTAMP:20261201T033339Z
+DTSTART:20270612T014000Z
+DTEND:20270612T044000Z
 SUMMARY:Braves @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894812@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270612
-DTEND;VALUE=DATE:20270613
+DTSTAMP:20261201T033339Z
+DTSTART:20270613T020500Z
+DTEND:20270613T050500Z
 SUMMARY:Braves @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894827@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270613
-DTEND;VALUE=DATE:20270614
+DTSTAMP:20261201T033339Z
+DTSTART:20270613T200500Z
+DTEND:20270613T230500Z
 SUMMARY:Braves @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894852@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Athletics @ Red Sox
@@ -991,7 +959,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894867@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Athletics @ Red Sox
@@ -1004,7 +972,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894883@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Athletics @ Red Sox
@@ -1017,7 +985,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894889@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Athletics @ Guardians
@@ -1030,7 +998,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894904@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Athletics @ Guardians
@@ -1043,7 +1011,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894919@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Athletics @ Guardians
@@ -1056,91 +1024,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894935@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270621
-DTEND;VALUE=DATE:20270622
+DTSTAMP:20261201T033339Z
+DTSTART:20270622T014000Z
+DTEND:20270622T044000Z
 SUMMARY:Red Sox @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894947@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270622
-DTEND;VALUE=DATE:20270623
+DTSTAMP:20261201T033339Z
+DTSTART:20270623T014000Z
+DTEND:20270623T044000Z
 SUMMARY:Red Sox @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894963@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270623
-DTEND;VALUE=DATE:20270624
+DTSTAMP:20261201T033339Z
+DTSTART:20270623T193500Z
+DTEND:20270623T223500Z
 SUMMARY:Red Sox @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894982@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270625
-DTEND;VALUE=DATE:20270626
+DTSTAMP:20261201T033339Z
+DTSTART:20270626T014000Z
+DTEND:20270626T044000Z
 SUMMARY:Diamondbacks @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894997@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270626
-DTEND;VALUE=DATE:20270627
+DTSTAMP:20261201T033339Z
+DTSTART:20270627T020500Z
+DTEND:20270627T050500Z
 SUMMARY:Diamondbacks @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895012@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270627
-DTEND;VALUE=DATE:20270628
+DTSTAMP:20261201T033339Z
+DTSTART:20270627T200500Z
+DTEND:20270627T230500Z
 SUMMARY:Diamondbacks @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895037@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270629T223500Z
 DTEND:20270630T013500Z
 SUMMARY:Athletics @ Orioles
@@ -1153,7 +1115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895052@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270630T223500Z
 DTEND:20270701T013500Z
 SUMMARY:Athletics @ Orioles
@@ -1166,7 +1128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895067@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270701T163500Z
 DTEND:20270701T193500Z
 SUMMARY:Athletics @ Orioles
@@ -1179,7 +1141,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895079@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270702T230500Z
 DTEND:20270703T020500Z
 SUMMARY:Athletics @ Nationals
@@ -1192,7 +1154,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895094@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270703T200500Z
 DTEND:20270703T230500Z
 SUMMARY:Athletics @ Nationals
@@ -1205,7 +1167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895109@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270704T150500Z
 DTEND:20270704T180500Z
 SUMMARY:Athletics @ Nationals
@@ -1218,105 +1180,98 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895127@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270705
-DTEND;VALUE=DATE:20270706
+DTSTAMP:20261201T033339Z
+DTSTART:20270706T014000Z
+DTEND:20270706T044000Z
 SUMMARY:Blue Jays @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895142@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270706
-DTEND;VALUE=DATE:20270707
+DTSTAMP:20261201T033339Z
+DTSTART:20270707T014000Z
+DTEND:20270707T044000Z
 SUMMARY:Blue Jays @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895157@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270707
-DTEND;VALUE=DATE:20270708
+DTSTAMP:20261201T033339Z
+DTSTART:20270708T014000Z
+DTEND:20270708T044000Z
 SUMMARY:Blue Jays @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895171@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270708
-DTEND;VALUE=DATE:20270709
+DTSTAMP:20261201T033339Z
+DTSTART:20270709T014000Z
+DTEND:20270709T044000Z
 SUMMARY:Blue Jays @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895185@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270709
-DTEND;VALUE=DATE:20270710
+DTSTAMP:20261201T033339Z
+DTSTART:20270710T014000Z
+DTEND:20270710T044000Z
 SUMMARY:Rangers @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895201@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270710
-DTEND;VALUE=DATE:20270711
+DTSTAMP:20261201T033339Z
+DTSTART:20270711T020500Z
+DTEND:20270711T050500Z
 SUMMARY:Rangers @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895216@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270711
-DTEND;VALUE=DATE:20270712
+DTSTAMP:20261201T033339Z
+DTSTART:20270711T200500Z
+DTEND:20270711T230500Z
 SUMMARY:Rangers @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895219@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Athletics @ Giants
@@ -1329,7 +1284,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895234@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:Athletics @ Giants
@@ -1342,7 +1297,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895249@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:Athletics @ Giants
@@ -1355,7 +1310,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895264@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 SUMMARY:Athletics @ Dodgers
@@ -1368,7 +1323,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895279@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:Athletics @ Dodgers
@@ -1381,7 +1336,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895294@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:Athletics @ Dodgers
@@ -1394,9 +1349,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895308@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270722T223800Z
-DTEND:20270723T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270723T013800Z
+DTEND:20270723T043800Z
 SUMMARY:Athletics @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -1407,9 +1362,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895316@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270723T223800Z
-DTEND:20270724T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270724T013800Z
+DTEND:20270724T043800Z
 SUMMARY:Athletics @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -1420,9 +1375,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895331@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270724T223800Z
-DTEND:20270725T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270725T013800Z
+DTEND:20270725T043800Z
 SUMMARY:Athletics @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -1433,9 +1388,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895346@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270725T230700Z
-DTEND:20270726T020700Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270726T020700Z
+DTEND:20270726T050700Z
 SUMMARY:Athletics @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -1446,130 +1401,124 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895373@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270727
-DTEND;VALUE=DATE:20270728
+DTSTAMP:20261201T033339Z
+DTSTART:20270728T014000Z
+DTEND:20270728T044000Z
 SUMMARY:Orioles @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895388@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270728
-DTEND;VALUE=DATE:20270729
+DTSTAMP:20261201T033339Z
+DTSTART:20270729T014000Z
+DTEND:20270729T044000Z
 SUMMARY:Orioles @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895403@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270729
-DTEND;VALUE=DATE:20270730
+DTSTAMP:20261201T033339Z
+DTSTART:20270730T014000Z
+DTEND:20270730T044000Z
 SUMMARY:Orioles @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895424@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270730
-DTEND;VALUE=DATE:20270731
+DTSTAMP:20261201T033339Z
+DTSTART:20270731T014000Z
+DTEND:20270731T044000Z
 SUMMARY:Rays @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895439@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270731
-DTEND;VALUE=DATE:20270801
+DTSTAMP:20261201T033339Z
+DTSTART:20270801T020500Z
+DTEND:20270801T050500Z
 SUMMARY:Rays @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895454@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270801
-DTEND;VALUE=DATE:20270802
+DTSTAMP:20261201T033339Z
+DTSTART:20270801T200500Z
+DTEND:20270801T230500Z
 SUMMARY:Rays @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895465@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270803
-DTEND;VALUE=DATE:20270804
+DTSTAMP:20261201T033339Z
+DTSTART:20270803T224000Z
+DTEND:20270804T014000Z
 SUMMARY:Athletics @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895480@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270804
-DTEND;VALUE=DATE:20270805
+DTSTAMP:20261201T033339Z
+DTSTART:20270804T224000Z
+DTEND:20270805T014000Z
 SUMMARY:Athletics @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895494@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270805
-DTEND;VALUE=DATE:20270806
+DTSTAMP:20261201T033339Z
+DTSTART:20270805T161000Z
+DTEND:20270805T191000Z
 SUMMARY:Athletics @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895503@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270807T001000Z
 DTEND:20270807T031000Z
 SUMMARY:Athletics @ Rangers
@@ -1582,7 +1531,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895518@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270807T231000Z
 DTEND:20270808T021000Z
 SUMMARY:Athletics @ Rangers
@@ -1595,7 +1544,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895533@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270808T184000Z
 DTEND:20270808T214000Z
 SUMMARY:Athletics @ Rangers
@@ -1608,91 +1557,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895567@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270810
-DTEND;VALUE=DATE:20270811
+DTSTAMP:20261201T033339Z
+DTSTART:20270811T014000Z
+DTEND:20270811T044000Z
 SUMMARY:Tigers @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895582@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270811
-DTEND;VALUE=DATE:20270812
+DTSTAMP:20261201T033339Z
+DTSTART:20270812T014000Z
+DTEND:20270812T044000Z
 SUMMARY:Tigers @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895591@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270812
-DTEND;VALUE=DATE:20270813
+DTSTAMP:20261201T033339Z
+DTSTART:20270812T193500Z
+DTEND:20270812T223500Z
 SUMMARY:Tigers @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895595@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270813
-DTEND;VALUE=DATE:20270814
+DTSTAMP:20261201T033339Z
+DTSTART:20270814T014000Z
+DTEND:20270814T044000Z
 SUMMARY:Angels @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895610@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270814
-DTEND;VALUE=DATE:20270815
+DTSTAMP:20261201T033339Z
+DTSTART:20270815T020500Z
+DTEND:20270815T050500Z
 SUMMARY:Angels @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895625@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270815
-DTEND;VALUE=DATE:20270816
+DTSTAMP:20261201T033339Z
+DTSTART:20270815T200500Z
+DTEND:20270815T230500Z
 SUMMARY:Angels @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895642@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270816T234000Z
 DTEND:20270817T024000Z
 SUMMARY:Athletics @ Brewers
@@ -1705,7 +1648,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895654@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270817T234000Z
 DTEND:20270818T024000Z
 SUMMARY:Athletics @ Brewers
@@ -1718,7 +1661,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895669@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270818T191000Z
 DTEND:20270818T221000Z
 SUMMARY:Athletics @ Brewers
@@ -1731,7 +1674,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895682@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
 SUMMARY:Athletics @ White Sox
@@ -1744,7 +1687,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895691@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:Athletics @ White Sox
@@ -1757,7 +1700,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895706@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270822
 SUMMARY:Athletics @ White Sox
@@ -1770,7 +1713,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895721@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:Athletics @ White Sox
@@ -1783,410 +1726,392 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895755@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270824
-DTEND;VALUE=DATE:20270825
+DTSTAMP:20261201T033339Z
+DTSTART:20270825T014000Z
+DTEND:20270825T044000Z
 SUMMARY:Phillies @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895770@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270825
-DTEND;VALUE=DATE:20270826
+DTSTAMP:20261201T033339Z
+DTSTART:20270826T014000Z
+DTEND:20270826T044000Z
 SUMMARY:Phillies @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895779@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270826
-DTEND;VALUE=DATE:20270827
+DTSTAMP:20261201T033339Z
+DTSTART:20270826T193500Z
+DTEND:20270826T223500Z
 SUMMARY:Phillies @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895793@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270827
-DTEND;VALUE=DATE:20270828
+DTSTAMP:20261201T033339Z
+DTSTART:20270828T014000Z
+DTEND:20270828T044000Z
 SUMMARY:Giants @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895808@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270828
-DTEND;VALUE=DATE:20270829
+DTSTAMP:20261201T033339Z
+DTSTART:20270829T020500Z
+DTEND:20270829T050500Z
 SUMMARY:Giants @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895823@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270829
-DTEND;VALUE=DATE:20270830
+DTSTAMP:20261201T033339Z
+DTSTART:20270829T200500Z
+DTEND:20270829T230500Z
 SUMMARY:Giants @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895825@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270830
-DTEND;VALUE=DATE:20270831
+DTSTAMP:20261201T033339Z
+DTSTART:20270831T014000Z
+DTEND:20270831T044000Z
 SUMMARY:Athletics @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895835@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
+DTSTAMP:20261201T033339Z
+DTSTART:20270901T014000Z
+DTEND:20270901T044000Z
 SUMMARY:Athletics @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895850@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270901
-DTEND;VALUE=DATE:20270902
+DTSTAMP:20261201T033339Z
+DTSTART:20270901T201000Z
+DTEND:20270901T231000Z
 SUMMARY:Athletics @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895873@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270903
-DTEND;VALUE=DATE:20270904
+DTSTAMP:20261201T033339Z
+DTSTART:20270904T001000Z
+DTEND:20270904T031000Z
 SUMMARY:Athletics @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895888@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270904
-DTEND;VALUE=DATE:20270905
+DTSTAMP:20261201T033339Z
+DTSTART:20270904T231000Z
+DTEND:20270905T021000Z
 SUMMARY:Athletics @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895903@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270905
-DTEND;VALUE=DATE:20270906
+DTSTAMP:20261201T033339Z
+DTSTART:20270905T181000Z
+DTEND:20270905T211000Z
 SUMMARY:Athletics @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895922@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270906
-DTEND;VALUE=DATE:20270907
+DTSTAMP:20261201T033339Z
+DTSTART:20270907T020500Z
+DTEND:20270907T050500Z
 SUMMARY:Royals @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895937@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270907
-DTEND;VALUE=DATE:20270908
+DTSTAMP:20261201T033339Z
+DTSTART:20270908T014000Z
+DTEND:20270908T044000Z
 SUMMARY:Royals @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895952@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270908
-DTEND;VALUE=DATE:20270909
+DTSTAMP:20261201T033339Z
+DTSTART:20270908T193500Z
+DTEND:20270908T223500Z
 SUMMARY:Royals @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895973@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
+DTSTAMP:20261201T033339Z
+DTSTART:20270911T014000Z
+DTEND:20270911T044000Z
 SUMMARY:Yankees @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895988@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270911
-DTEND;VALUE=DATE:20270912
+DTSTAMP:20261201T033339Z
+DTSTART:20270912T020500Z
+DTEND:20270912T050500Z
 SUMMARY:Yankees @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896003@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270912
-DTEND;VALUE=DATE:20270913
+DTSTAMP:20261201T033339Z
+DTSTART:20270912T200500Z
+DTEND:20270912T230500Z
 SUMMARY:Yankees @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896018@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270914
-DTEND;VALUE=DATE:20270915
+DTSTAMP:20261201T033339Z
+DTSTART:20270914T224000Z
+DTEND:20270915T014000Z
 SUMMARY:Athletics @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896033@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270915
-DTEND;VALUE=DATE:20270916
+DTSTAMP:20261201T033339Z
+DTSTART:20270915T224000Z
+DTEND:20270916T014000Z
 SUMMARY:Athletics @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896048@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270916
-DTEND;VALUE=DATE:20270917
+DTSTAMP:20261201T033339Z
+DTSTART:20270916T171000Z
+DTEND:20270916T201000Z
 SUMMARY:Athletics @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896062@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270917
-DTEND;VALUE=DATE:20270918
+DTSTAMP:20261201T033339Z
+DTSTART:20270917T224000Z
+DTEND:20270918T014000Z
 SUMMARY:Athletics @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896077@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270918
-DTEND;VALUE=DATE:20270919
+DTSTAMP:20261201T033339Z
+DTSTART:20270918T224000Z
+DTEND:20270919T014000Z
 SUMMARY:Athletics @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896092@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270919
-DTEND;VALUE=DATE:20270920
+DTSTAMP:20261201T033339Z
+DTSTART:20270919T174000Z
+DTEND:20270919T204000Z
 SUMMARY:Athletics @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896110@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270921
-DTEND;VALUE=DATE:20270922
+DTSTAMP:20261201T033339Z
+DTSTART:20270922T014000Z
+DTEND:20270922T044000Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896125@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270922
-DTEND;VALUE=DATE:20270923
+DTSTAMP:20261201T033339Z
+DTSTART:20270923T014000Z
+DTEND:20270923T044000Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896139@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270923
-DTEND;VALUE=DATE:20270924
+DTSTAMP:20261201T033339Z
+DTSTART:20270924T014000Z
+DTEND:20270924T044000Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896161@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270924
-DTEND;VALUE=DATE:20270925
+DTSTAMP:20261201T033339Z
+DTSTART:20270925T014000Z
+DTEND:20270925T044000Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896176@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270925
-DTEND;VALUE=DATE:20270926
+DTSTAMP:20261201T033339Z
+DTSTART:20270926T020500Z
+DTEND:20270926T050500Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896191@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270926
-DTEND;VALUE=DATE:20270927
+DTSTAMP:20261201T033339Z
+DTSTART:20270926T190500Z
+DTEND:20270926T220500Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

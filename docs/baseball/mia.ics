@@ -10,124 +10,124 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:espn-401893775@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270325
-DTEND;VALUE=DATE:20270326
+DTSTAMP:20261201T033339Z
+DTSTART:20270325T201000Z
+DTEND:20270325T231000Z
 SUMMARY:Mets @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893795@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270327
-DTEND;VALUE=DATE:20270328
+DTSTAMP:20261201T033339Z
+DTSTART:20270327T201000Z
+DTEND:20270327T231000Z
 SUMMARY:Mets @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893808@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270328
-DTEND;VALUE=DATE:20270329
+DTSTAMP:20261201T033339Z
+DTSTART:20270328T174000Z
+DTEND:20270328T204000Z
 SUMMARY:Mets @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893822@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270329
-DTEND;VALUE=DATE:20270330
+DTSTAMP:20261201T033339Z
+DTSTART:20270329T224000Z
+DTEND:20270330T014000Z
 SUMMARY:Phillies @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893837@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270330
-DTEND;VALUE=DATE:20270331
+DTSTAMP:20261201T033339Z
+DTSTART:20270330T224000Z
+DTEND:20270331T014000Z
 SUMMARY:Phillies @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893851@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
+DTSTAMP:20261201T033339Z
+DTSTART:20270331T164000Z
+DTEND:20270331T194000Z
 SUMMARY:Phillies @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893869@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
+DTSTAMP:20261201T033339Z
+DTSTART:20270403T014000Z
+DTEND:20270403T044000Z
 SUMMARY:Marlins @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893883@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
+DTSTAMP:20261201T033339Z
+DTSTART:20270404T001000Z
+DTEND:20270404T031000Z
 SUMMARY:Marlins @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893898@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270405
+DTSTAMP:20261201T033339Z
+DTSTART:20270404T201000Z
+DTEND:20270404T231000Z
 SUMMARY:Marlins @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893912@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270406T004000Z
 DTEND:20270406T034000Z
 SUMMARY:Marlins @ Rockies
@@ -140,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893926@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270407T004000Z
 DTEND:20270407T034000Z
 SUMMARY:Marlins @ Rockies
@@ -153,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893941@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270407T191000Z
 DTEND:20270407T221000Z
 SUMMARY:Marlins @ Rockies
@@ -166,85 +166,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893956@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
+DTSTAMP:20261201T033339Z
+DTSTART:20270409T231000Z
+DTEND:20270410T021000Z
 SUMMARY:Braves @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893971@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270411
+DTSTAMP:20261201T033339Z
+DTSTART:20270410T201000Z
+DTEND:20270410T231000Z
 SUMMARY:Braves @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893986@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
+DTSTAMP:20261201T033339Z
+DTSTART:20270411T174000Z
+DTEND:20270411T204000Z
 SUMMARY:Braves @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894004@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270413
-DTEND;VALUE=DATE:20270414
+DTSTAMP:20261201T033339Z
+DTSTART:20270413T224000Z
+DTEND:20270414T014000Z
 SUMMARY:Diamondbacks @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894019@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
+DTSTAMP:20261201T033339Z
+DTSTART:20270414T224000Z
+DTEND:20270415T014000Z
 SUMMARY:Diamondbacks @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894034@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270416
+DTSTAMP:20261201T033339Z
+DTSTART:20270415T164000Z
+DTEND:20270415T194000Z
 SUMMARY:Diamondbacks @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894055@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270416T231500Z
 DTEND:20270417T021500Z
 SUMMARY:Marlins @ Braves
@@ -257,7 +257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894070@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270417T231500Z
 DTEND:20270418T021500Z
 SUMMARY:Marlins @ Braves
@@ -270,7 +270,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894085@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270418T173500Z
 DTEND:20270418T203500Z
 SUMMARY:Marlins @ Braves
@@ -283,46 +283,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894094@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270419
-DTEND;VALUE=DATE:20270420
+DTSTAMP:20261201T033339Z
+DTSTART:20270419T224000Z
+DTEND:20270420T014000Z
 SUMMARY:Reds @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894103@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270421
+DTSTAMP:20261201T033339Z
+DTSTART:20270420T224000Z
+DTEND:20270421T014000Z
 SUMMARY:Reds @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894118@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
+DTSTAMP:20261201T033339Z
+DTSTART:20270421T164000Z
+DTEND:20270421T194000Z
 SUMMARY:Reds @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894148@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270423T230500Z
 DTEND:20270424T020500Z
 SUMMARY:Marlins @ Orioles
@@ -335,7 +335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894163@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270424T200500Z
 DTEND:20270424T230500Z
 SUMMARY:Marlins @ Orioles
@@ -348,7 +348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894178@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270425T173500Z
 DTEND:20270425T203500Z
 SUMMARY:Marlins @ Orioles
@@ -361,7 +361,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894191@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270426T224000Z
 DTEND:20270427T014000Z
 SUMMARY:Marlins @ Reds
@@ -374,7 +374,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894204@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270427T224000Z
 DTEND:20270428T014000Z
 SUMMARY:Marlins @ Reds
@@ -387,7 +387,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894219@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270428T214000Z
 DTEND:20270429T004000Z
 SUMMARY:Marlins @ Reds
@@ -400,137 +400,137 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894240@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
+DTSTAMP:20261201T033339Z
+DTSTART:20270430T231000Z
+DTEND:20270501T021000Z
 SUMMARY:Astros @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894255@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
+DTSTAMP:20261201T033339Z
+DTSTART:20270501T201000Z
+DTEND:20270501T231000Z
 SUMMARY:Astros @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894270@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
+DTSTAMP:20261201T033339Z
+DTSTART:20270502T174000Z
+DTEND:20270502T204000Z
 SUMMARY:Astros @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894290@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270503
-DTEND;VALUE=DATE:20270504
+DTSTAMP:20261201T033339Z
+DTSTART:20270503T224000Z
+DTEND:20270504T014000Z
 SUMMARY:Nationals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894305@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270504
-DTEND;VALUE=DATE:20270505
+DTSTAMP:20261201T033339Z
+DTSTART:20270504T224000Z
+DTEND:20270505T014000Z
 SUMMARY:Nationals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894320@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
+DTSTAMP:20261201T033339Z
+DTSTART:20270505T224000Z
+DTEND:20270506T014000Z
 SUMMARY:Nationals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894330@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270506
-DTEND;VALUE=DATE:20270507
+DTSTAMP:20261201T033339Z
+DTSTART:20270506T224000Z
+DTEND:20270507T014000Z
 SUMMARY:Nationals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894337@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270507
-DTEND;VALUE=DATE:20270508
+DTSTAMP:20261201T033339Z
+DTSTART:20270507T231000Z
+DTEND:20270508T021000Z
 SUMMARY:Yankees @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894352@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270509
+DTSTAMP:20261201T033339Z
+DTSTART:20270508T201000Z
+DTEND:20270508T231000Z
 SUMMARY:Yankees @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894367@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270509
-DTEND;VALUE=DATE:20270510
+DTSTAMP:20261201T033339Z
+DTSTART:20270509T174000Z
+DTEND:20270509T204000Z
 SUMMARY:Yankees @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894390@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Marlins @ Cubs
@@ -543,7 +543,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894405@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Marlins @ Cubs
@@ -556,7 +556,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894418@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Marlins @ Cubs
@@ -569,7 +569,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894432@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Marlins @ White Sox
@@ -582,7 +582,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894447@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Marlins @ White Sox
@@ -595,7 +595,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894462@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Marlins @ White Sox
@@ -608,7 +608,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894472@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270517T224000Z
 DTEND:20270518T014000Z
 SUMMARY:Marlins @ Phillies
@@ -621,7 +621,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894483@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270518T224000Z
 DTEND:20270519T014000Z
 SUMMARY:Marlins @ Phillies
@@ -634,7 +634,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894498@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270519T173500Z
 DTEND:20270519T203500Z
 SUMMARY:Marlins @ Phillies
@@ -647,85 +647,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894524@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270522
+DTSTAMP:20261201T033339Z
+DTSTART:20270521T231000Z
+DTEND:20270522T021000Z
 SUMMARY:Brewers @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894539@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270523
+DTSTAMP:20261201T033339Z
+DTSTART:20270522T201000Z
+DTEND:20270522T231000Z
 SUMMARY:Brewers @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894554@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270523
-DTEND;VALUE=DATE:20270524
+DTSTAMP:20261201T033339Z
+DTSTART:20270523T174000Z
+DTEND:20270523T204000Z
 SUMMARY:Brewers @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894567@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270525
+DTSTAMP:20261201T033339Z
+DTSTART:20270524T224000Z
+DTEND:20270525T014000Z
 SUMMARY:Tigers @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894577@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270525
-DTEND;VALUE=DATE:20270526
+DTSTAMP:20261201T033339Z
+DTSTART:20270525T224000Z
+DTEND:20270526T014000Z
 SUMMARY:Tigers @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894592@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270526
-DTEND;VALUE=DATE:20270527
+DTSTAMP:20261201T033339Z
+DTSTART:20270526T164000Z
+DTEND:20270526T194000Z
 SUMMARY:Tigers @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894618@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270528T230500Z
 DTEND:20270529T020500Z
 SUMMARY:Marlins @ Nationals
@@ -738,7 +738,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894633@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270529T200500Z
 DTEND:20270529T230500Z
 SUMMARY:Marlins @ Nationals
@@ -751,7 +751,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894648@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270530T173500Z
 DTEND:20270530T203500Z
 SUMMARY:Marlins @ Nationals
@@ -764,46 +764,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894655@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270531
-DTEND;VALUE=DATE:20270601
+DTSTAMP:20261201T033339Z
+DTSTART:20270531T224000Z
+DTEND:20270601T014000Z
 SUMMARY:Cubs @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894670@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
+DTSTAMP:20261201T033339Z
+DTSTART:20270601T224000Z
+DTEND:20270602T014000Z
 SUMMARY:Cubs @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894685@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270602
-DTEND;VALUE=DATE:20270603
+DTSTAMP:20261201T033339Z
+DTSTART:20270602T201000Z
+DTEND:20270602T231000Z
 SUMMARY:Cubs @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894701@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270603T231000Z
 DTEND:20270604T021000Z
 SUMMARY:Marlins @ Mets
@@ -816,7 +816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894709@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270604T231000Z
 DTEND:20270605T021000Z
 SUMMARY:Marlins @ Mets
@@ -829,7 +829,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894724@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270605T201000Z
 DTEND:20270605T231000Z
 SUMMARY:Marlins @ Mets
@@ -842,7 +842,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894738@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270606T174000Z
 DTEND:20270606T204000Z
 SUMMARY:Marlins @ Mets
@@ -855,7 +855,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894765@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Marlins @ Red Sox
@@ -868,7 +868,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894780@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:Marlins @ Red Sox
@@ -881,7 +881,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894793@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Marlins @ Red Sox
@@ -894,85 +894,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894806@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270611
-DTEND;VALUE=DATE:20270612
+DTSTAMP:20261201T033339Z
+DTSTART:20270611T231000Z
+DTEND:20270612T021000Z
 SUMMARY:Padres @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894821@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270612
-DTEND;VALUE=DATE:20270613
+DTSTAMP:20261201T033339Z
+DTSTART:20270612T201000Z
+DTEND:20270612T231000Z
 SUMMARY:Padres @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894836@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270613
-DTEND;VALUE=DATE:20270614
+DTSTAMP:20261201T033339Z
+DTSTART:20270613T174000Z
+DTEND:20270613T204000Z
 SUMMARY:Padres @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894850@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270615
+DTSTAMP:20261201T033339Z
+DTSTART:20270614T224000Z
+DTEND:20270615T014000Z
 SUMMARY:Blue Jays @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894865@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270615
-DTEND;VALUE=DATE:20270616
+DTSTAMP:20261201T033339Z
+DTSTART:20270615T224000Z
+DTEND:20270616T014000Z
 SUMMARY:Blue Jays @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894880@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270617
+DTSTAMP:20261201T033339Z
+DTSTART:20270616T164000Z
+DTEND:20270616T194000Z
 SUMMARY:Blue Jays @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894895@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Marlins @ Dodgers
@@ -985,7 +985,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894910@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Marlins @ Dodgers
@@ -998,7 +998,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894925@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Marlins @ Dodgers
@@ -1011,176 +1011,176 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894939@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270621
-DTEND;VALUE=DATE:20270622
+DTSTAMP:20261201T033339Z
+DTSTART:20270622T014000Z
+DTEND:20270622T044000Z
 SUMMARY:Marlins @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894954@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270622
-DTEND;VALUE=DATE:20270623
+DTSTAMP:20261201T033339Z
+DTSTART:20270623T014000Z
+DTEND:20270623T044000Z
 SUMMARY:Marlins @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894968@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270623
-DTEND;VALUE=DATE:20270624
+DTSTAMP:20261201T033339Z
+DTSTART:20270623T201000Z
+DTEND:20270623T231000Z
 SUMMARY:Marlins @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894989@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270625
-DTEND;VALUE=DATE:20270626
+DTSTAMP:20261201T033339Z
+DTSTART:20270625T231000Z
+DTEND:20270626T021000Z
 SUMMARY:Dodgers @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895004@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270626
-DTEND;VALUE=DATE:20270627
+DTSTAMP:20261201T033339Z
+DTSTART:20270626T201000Z
+DTEND:20270626T231000Z
 SUMMARY:Dodgers @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895019@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270627
-DTEND;VALUE=DATE:20270628
+DTSTAMP:20261201T033339Z
+DTSTART:20270627T174000Z
+DTEND:20270627T204000Z
 SUMMARY:Dodgers @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895033@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270628
-DTEND;VALUE=DATE:20270629
+DTSTAMP:20261201T033339Z
+DTSTART:20270628T224000Z
+DTEND:20270629T014000Z
 SUMMARY:Cardinals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895048@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270629
-DTEND;VALUE=DATE:20270630
+DTSTAMP:20261201T033339Z
+DTSTART:20270629T224000Z
+DTEND:20270630T014000Z
 SUMMARY:Cardinals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895063@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270701
+DTSTAMP:20261201T033339Z
+DTSTART:20270630T224000Z
+DTEND:20270701T014000Z
 SUMMARY:Cardinals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895074@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270701
-DTEND;VALUE=DATE:20270702
+DTSTAMP:20261201T033339Z
+DTSTART:20270701T224000Z
+DTEND:20270702T014000Z
 SUMMARY:Pirates @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895087@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270702
-DTEND;VALUE=DATE:20270703
+DTSTAMP:20261201T033339Z
+DTSTART:20270702T231000Z
+DTEND:20270703T021000Z
 SUMMARY:Pirates @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895102@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270703
-DTEND;VALUE=DATE:20270704
+DTSTAMP:20261201T033339Z
+DTSTART:20270703T201000Z
+DTEND:20270703T231000Z
 SUMMARY:Pirates @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895117@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270704
-DTEND;VALUE=DATE:20270705
+DTSTAMP:20261201T033339Z
+DTSTART:20270704T174000Z
+DTEND:20270704T204000Z
 SUMMARY:Pirates @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895135@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270706T231000Z
 DTEND:20270707T021000Z
 SUMMARY:Marlins @ Mets
@@ -1193,7 +1193,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895150@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270707T231000Z
 DTEND:20270708T021000Z
 SUMMARY:Marlins @ Mets
@@ -1206,7 +1206,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895165@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270708T231000Z
 DTEND:20270709T021000Z
 SUMMARY:Marlins @ Mets
@@ -1219,124 +1219,124 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895179@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270709
-DTEND;VALUE=DATE:20270710
+DTSTAMP:20261201T033339Z
+DTSTART:20270709T224000Z
+DTEND:20270710T014000Z
 SUMMARY:Marlins @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895194@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270710
-DTEND;VALUE=DATE:20270711
+DTSTAMP:20261201T033339Z
+DTSTART:20270710T200500Z
+DTEND:20270710T230500Z
 SUMMARY:Marlins @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895210@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270711
-DTEND;VALUE=DATE:20270712
+DTSTAMP:20261201T033339Z
+DTSTART:20270711T173500Z
+DTEND:20270711T203500Z
 SUMMARY:Marlins @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895231@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270716
-DTEND;VALUE=DATE:20270717
+DTSTAMP:20261201T033339Z
+DTSTART:20270716T231000Z
+DTEND:20270717T021000Z
 SUMMARY:Rays @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895246@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270717
-DTEND;VALUE=DATE:20270718
+DTSTAMP:20261201T033339Z
+DTSTART:20270717T201000Z
+DTEND:20270717T231000Z
 SUMMARY:Rays @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895261@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270718
-DTEND;VALUE=DATE:20270719
+DTSTAMP:20261201T033339Z
+DTSTART:20270718T174000Z
+DTEND:20270718T204000Z
 SUMMARY:Rays @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895277@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270719
-DTEND;VALUE=DATE:20270720
+DTSTAMP:20261201T033339Z
+DTSTART:20270719T224000Z
+DTEND:20270720T014000Z
 SUMMARY:Nationals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895292@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270720
-DTEND;VALUE=DATE:20270721
+DTSTAMP:20261201T033339Z
+DTSTART:20270720T224000Z
+DTEND:20270721T014000Z
 SUMMARY:Nationals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895307@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270721
-DTEND;VALUE=DATE:20270722
+DTSTAMP:20261201T033339Z
+DTSTART:20270721T161000Z
+DTEND:20270721T191000Z
 SUMMARY:Nationals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895313@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270722T234000Z
 DTEND:20270723T024000Z
 SUMMARY:Marlins @ Brewers
@@ -1349,7 +1349,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895325@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270723T234000Z
 DTEND:20270724T024000Z
 SUMMARY:Marlins @ Brewers
@@ -1362,7 +1362,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895340@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270724T231000Z
 DTEND:20270725T021000Z
 SUMMARY:Marlins @ Brewers
@@ -1375,7 +1375,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895355@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270725T181000Z
 DTEND:20270725T211000Z
 SUMMARY:Marlins @ Brewers
@@ -1388,7 +1388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895366@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:Marlins @ Guardians
@@ -1401,7 +1401,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895380@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Marlins @ Guardians
@@ -1414,7 +1414,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895395@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Marlins @ Guardians
@@ -1427,85 +1427,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895420@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270730
-DTEND;VALUE=DATE:20270731
+DTSTAMP:20261201T033339Z
+DTSTART:20270730T231000Z
+DTEND:20270731T021000Z
 SUMMARY:Phillies @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895435@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270731
-DTEND;VALUE=DATE:20270801
+DTSTAMP:20261201T033339Z
+DTSTART:20270731T201000Z
+DTEND:20270731T231000Z
 SUMMARY:Phillies @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895450@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270801
-DTEND;VALUE=DATE:20270802
+DTSTAMP:20261201T033339Z
+DTSTART:20270801T174000Z
+DTEND:20270801T204000Z
 SUMMARY:Phillies @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895465@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270803
-DTEND;VALUE=DATE:20270804
+DTSTAMP:20261201T033339Z
+DTSTART:20270803T224000Z
+DTEND:20270804T014000Z
 SUMMARY:Athletics @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895480@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270804
-DTEND;VALUE=DATE:20270805
+DTSTAMP:20261201T033339Z
+DTSTART:20270804T224000Z
+DTEND:20270805T014000Z
 SUMMARY:Athletics @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895494@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270805
-DTEND;VALUE=DATE:20270806
+DTSTAMP:20261201T033339Z
+DTSTART:20270805T161000Z
+DTEND:20270805T191000Z
 SUMMARY:Athletics @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895513@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270807T014000Z
 DTEND:20270807T044000Z
 SUMMARY:Marlins @ Padres
@@ -1518,7 +1518,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895528@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270808T004000Z
 DTEND:20270808T034000Z
 SUMMARY:Marlins @ Padres
@@ -1531,7 +1531,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895543@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270808T201000Z
 DTEND:20270808T231000Z
 SUMMARY:Marlins @ Padres
@@ -1544,9 +1544,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895556@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270809T223800Z
-DTEND:20270810T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270810T013800Z
+DTEND:20270810T043800Z
 SUMMARY:Marlins @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -1557,9 +1557,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895570@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270810T223800Z
-DTEND:20270811T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270811T013800Z
+DTEND:20270811T043800Z
 SUMMARY:Marlins @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -1570,7 +1570,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895585@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270811T200700Z
 DTEND:20270811T230700Z
 SUMMARY:Marlins @ Angels
@@ -1583,98 +1583,98 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895605@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270813
-DTEND;VALUE=DATE:20270814
+DTSTAMP:20261201T033339Z
+DTSTART:20270813T231000Z
+DTEND:20270814T021000Z
 SUMMARY:Giants @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895620@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270814
-DTEND;VALUE=DATE:20270815
+DTSTAMP:20261201T033339Z
+DTSTART:20270814T201000Z
+DTEND:20270814T231000Z
 SUMMARY:Giants @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895635@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270815
-DTEND;VALUE=DATE:20270816
+DTSTAMP:20261201T033339Z
+DTSTART:20270815T174000Z
+DTEND:20270815T204000Z
 SUMMARY:Giants @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895643@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270816
-DTEND;VALUE=DATE:20270817
+DTSTAMP:20261201T033339Z
+DTSTART:20270816T224000Z
+DTEND:20270817T014000Z
 SUMMARY:Braves @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895655@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270817
-DTEND;VALUE=DATE:20270818
+DTSTAMP:20261201T033339Z
+DTSTART:20270817T224000Z
+DTEND:20270818T014000Z
 SUMMARY:Braves @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895670@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270818
-DTEND;VALUE=DATE:20270819
+DTSTAMP:20261201T033339Z
+DTSTART:20270818T224000Z
+DTEND:20270819T014000Z
 SUMMARY:Braves @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895683@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270819
-DTEND;VALUE=DATE:20270820
+DTSTAMP:20261201T033339Z
+DTSTART:20270819T171000Z
+DTEND:20270819T201000Z
 SUMMARY:Braves @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895697@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:Marlins @ Giants
@@ -1687,7 +1687,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895712@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270822
 SUMMARY:Marlins @ Giants
@@ -1700,7 +1700,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895727@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:Marlins @ Giants
@@ -1713,7 +1713,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895738@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270823T234500Z
 DTEND:20270824T024500Z
 SUMMARY:Marlins @ Cardinals
@@ -1726,7 +1726,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895751@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270824T234500Z
 DTEND:20270825T024500Z
 SUMMARY:Marlins @ Cardinals
@@ -1739,7 +1739,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895766@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270825T234500Z
 DTEND:20270826T024500Z
 SUMMARY:Marlins @ Cardinals
@@ -1752,85 +1752,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895788@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270827
-DTEND;VALUE=DATE:20270828
+DTSTAMP:20261201T033339Z
+DTSTART:20270827T231000Z
+DTEND:20270828T021000Z
 SUMMARY:Royals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895803@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270828
-DTEND;VALUE=DATE:20270829
+DTSTAMP:20261201T033339Z
+DTSTART:20270828T201000Z
+DTEND:20270828T231000Z
 SUMMARY:Royals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895818@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270829
-DTEND;VALUE=DATE:20270830
+DTSTAMP:20261201T033339Z
+DTSTART:20270829T174000Z
+DTEND:20270829T204000Z
 SUMMARY:Royals @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895842@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
+DTSTAMP:20261201T033339Z
+DTSTART:20270831T224000Z
+DTEND:20270901T014000Z
 SUMMARY:Mets @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895857@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270901
-DTEND;VALUE=DATE:20270902
+DTSTAMP:20261201T033339Z
+DTSTART:20270901T224000Z
+DTEND:20270902T014000Z
 SUMMARY:Mets @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895867@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270902
-DTEND;VALUE=DATE:20270903
+DTSTAMP:20261201T033339Z
+DTSTART:20270902T201000Z
+DTEND:20270902T231000Z
 SUMMARY:Mets @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895879@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270903T230500Z
 DTEND:20270904T020500Z
 SUMMARY:Marlins @ Nationals
@@ -1843,7 +1843,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895894@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270904T200500Z
 DTEND:20270904T230500Z
 SUMMARY:Marlins @ Nationals
@@ -1856,7 +1856,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895909@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270905T173500Z
 DTEND:20270905T203500Z
 SUMMARY:Marlins @ Nationals
@@ -1869,7 +1869,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895924@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 SUMMARY:Marlins @ Phillies
@@ -1883,7 +1883,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895939@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270907T224000Z
 DTEND:20270908T014000Z
 SUMMARY:Marlins @ Phillies
@@ -1896,7 +1896,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895954@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270908T224000Z
 DTEND:20270909T014000Z
 SUMMARY:Marlins @ Phillies
@@ -1909,7 +1909,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895963@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270909T170500Z
 DTEND:20270909T200500Z
 SUMMARY:Marlins @ Phillies
@@ -1922,124 +1922,124 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895971@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
+DTSTAMP:20261201T033339Z
+DTSTART:20270910T224000Z
+DTEND:20270911T014000Z
 SUMMARY:Marlins @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895986@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270911
-DTEND;VALUE=DATE:20270912
+DTSTAMP:20261201T033339Z
+DTSTART:20270911T201000Z
+DTEND:20270911T231000Z
 SUMMARY:Marlins @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896001@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270912
-DTEND;VALUE=DATE:20270913
+DTSTAMP:20261201T033339Z
+DTSTART:20270912T174000Z
+DTEND:20270912T204000Z
 SUMMARY:Marlins @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896024@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270914
-DTEND;VALUE=DATE:20270915
+DTSTAMP:20261201T033339Z
+DTSTART:20270914T224000Z
+DTEND:20270915T014000Z
 SUMMARY:Rockies @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896039@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270915
-DTEND;VALUE=DATE:20270916
+DTSTAMP:20261201T033339Z
+DTSTART:20270915T224000Z
+DTEND:20270916T014000Z
 SUMMARY:Rockies @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896054@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270916
-DTEND;VALUE=DATE:20270917
+DTSTAMP:20261201T033339Z
+DTSTART:20270916T224000Z
+DTEND:20270917T014000Z
 SUMMARY:Rockies @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896069@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270917
-DTEND;VALUE=DATE:20270918
+DTSTAMP:20261201T033339Z
+DTSTART:20270917T231000Z
+DTEND:20270918T021000Z
 SUMMARY:Twins @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896084@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270918
-DTEND;VALUE=DATE:20270919
+DTSTAMP:20261201T033339Z
+DTSTART:20270918T201000Z
+DTEND:20270918T231000Z
 SUMMARY:Twins @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896099@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270919
-DTEND;VALUE=DATE:20270920
+DTSTAMP:20261201T033339Z
+DTSTART:20270919T174000Z
+DTEND:20270919T204000Z
 SUMMARY:Twins @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896113@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270922T001000Z
 DTEND:20270922T031000Z
 SUMMARY:Marlins @ Rangers
@@ -2052,7 +2052,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896128@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270923T001000Z
 DTEND:20270923T031000Z
 SUMMARY:Marlins @ Rangers
@@ -2065,7 +2065,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896142@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270923T184000Z
 DTEND:20270923T214000Z
 SUMMARY:Marlins @ Rangers
@@ -2078,7 +2078,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896156@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270924T231500Z
 DTEND:20270925T021500Z
 SUMMARY:Marlins @ Braves
@@ -2091,7 +2091,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896171@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270925T231500Z
 DTEND:20270926T021500Z
 SUMMARY:Marlins @ Braves
@@ -2104,7 +2104,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896186@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270926T191000Z
 DTEND:20270926T221000Z
 SUMMARY:Marlins @ Braves

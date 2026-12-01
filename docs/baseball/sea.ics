@@ -10,137 +10,137 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:espn-401893770@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270324
-DTEND;VALUE=DATE:20270325
+DTSTAMP:20261201T033339Z
+DTSTART:20270325T001000Z
+DTEND:20270325T031000Z
 SUMMARY:Red Sox @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893783@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270326
-DTEND;VALUE=DATE:20270327
+DTSTAMP:20261201T033339Z
+DTSTART:20270327T014000Z
+DTEND:20270327T044000Z
 SUMMARY:Red Sox @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893790@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270327
-DTEND;VALUE=DATE:20270328
+DTSTAMP:20261201T033339Z
+DTSTART:20270328T014000Z
+DTEND:20270328T044000Z
 SUMMARY:Red Sox @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893803@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270328
-DTEND;VALUE=DATE:20270329
+DTSTAMP:20261201T033339Z
+DTSTART:20270328T201000Z
+DTEND:20270328T231000Z
 SUMMARY:Red Sox @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893825@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270329
-DTEND;VALUE=DATE:20270330
+DTSTAMP:20261201T033339Z
+DTSTART:20270330T014000Z
+DTEND:20270330T044000Z
 SUMMARY:Rangers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893840@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270330
-DTEND;VALUE=DATE:20270331
+DTSTAMP:20261201T033339Z
+DTSTART:20270331T014000Z
+DTEND:20270331T044000Z
 SUMMARY:Rangers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893854@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
+DTSTAMP:20261201T033339Z
+DTSTART:20270331T201000Z
+DTEND:20270331T231000Z
 SUMMARY:Rangers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893872@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
+DTSTAMP:20261201T033339Z
+DTSTART:20270402T230700Z
+DTEND:20270403T020700Z
 SUMMARY:Mariners @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893887@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
+DTSTAMP:20261201T033339Z
+DTSTART:20270403T190700Z
+DTEND:20270403T220700Z
 SUMMARY:Mariners @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893902@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270405
+DTSTAMP:20261201T033339Z
+DTSTART:20270404T173700Z
+DTEND:20270404T203700Z
 SUMMARY:Mariners @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893916@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Mariners @ Guardians
@@ -153,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893930@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Mariners @ Guardians
@@ -166,7 +166,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893945@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Mariners @ Guardians
@@ -179,98 +179,98 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893960@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
+DTSTAMP:20261201T033339Z
+DTSTART:20270410T014000Z
+DTEND:20270410T044000Z
 SUMMARY:Rockies @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893975@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270411
+DTSTAMP:20261201T033339Z
+DTSTART:20270411T014000Z
+DTEND:20270411T044000Z
 SUMMARY:Rockies @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893990@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
+DTSTAMP:20261201T033339Z
+DTSTART:20270411T201000Z
+DTEND:20270411T231000Z
 SUMMARY:Rockies @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894009@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270413
-DTEND;VALUE=DATE:20270414
+DTSTAMP:20261201T033339Z
+DTSTART:20270414T014000Z
+DTEND:20270414T044000Z
 SUMMARY:White Sox @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894024@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
+DTSTAMP:20261201T033339Z
+DTSTART:20270415T014000Z
+DTEND:20270415T044000Z
 SUMMARY:White Sox @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894039@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270416
+DTSTAMP:20261201T033339Z
+DTSTART:20270415T201000Z
+DTEND:20270415T231000Z
 SUMMARY:White Sox @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894054@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270417
+DTSTAMP:20261201T033339Z
+DTSTART:20270417T014000Z
+DTEND:20270417T044000Z
 SUMMARY:Astros @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894069@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270417T231500Z
 DTEND:20270418T021500Z
 SUMMARY:Astros @ Mariners
@@ -283,20 +283,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894084@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270418
-DTEND;VALUE=DATE:20270419
+DTSTAMP:20261201T033339Z
+DTSTART:20270418T201000Z
+DTEND:20270418T231000Z
 SUMMARY:Astros @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894101@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270420T001000Z
 DTEND:20270420T031000Z
 SUMMARY:Mariners @ Rangers
@@ -309,7 +309,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894113@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270421T001000Z
 DTEND:20270421T031000Z
 SUMMARY:Mariners @ Rangers
@@ -322,7 +322,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894128@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270421T184000Z
 DTEND:20270421T214000Z
 SUMMARY:Mariners @ Rangers
@@ -335,63 +335,59 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894137@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270422
-DTEND;VALUE=DATE:20270423
+DTSTAMP:20261201T033339Z
+DTSTART:20270423T014000Z
+DTEND:20270423T044000Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894152@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270423
-DTEND;VALUE=DATE:20270424
+DTSTAMP:20261201T033339Z
+DTSTART:20270424T014000Z
+DTEND:20270424T044000Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894167@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270424
-DTEND;VALUE=DATE:20270425
+DTSTAMP:20261201T033339Z
+DTSTART:20270424T200500Z
+DTEND:20270424T230500Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894182@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
+DTSTAMP:20261201T033339Z
+DTSTART:20270425T200500Z
+DTEND:20270425T230500Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894194@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Mariners @ Giants
@@ -404,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894209@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Mariners @ Giants
@@ -417,7 +413,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894224@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Mariners @ Giants
@@ -430,85 +426,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894242@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
+DTSTAMP:20261201T033339Z
+DTSTART:20270501T014000Z
+DTEND:20270501T044000Z
 SUMMARY:Twins @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894257@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
+DTSTAMP:20261201T033339Z
+DTSTART:20270502T014000Z
+DTEND:20270502T044000Z
 SUMMARY:Twins @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894272@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
+DTSTAMP:20261201T033339Z
+DTSTART:20270502T201000Z
+DTEND:20270502T231000Z
 SUMMARY:Twins @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894284@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270503
-DTEND;VALUE=DATE:20270504
+DTSTAMP:20261201T033339Z
+DTSTART:20270504T014000Z
+DTEND:20270504T044000Z
 SUMMARY:Dodgers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894297@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270504
-DTEND;VALUE=DATE:20270505
+DTSTAMP:20261201T033339Z
+DTSTART:20270505T014000Z
+DTEND:20270505T044000Z
 SUMMARY:Dodgers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894312@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
+DTSTAMP:20261201T033339Z
+DTSTART:20270506T014000Z
+DTEND:20270506T044000Z
 SUMMARY:Dodgers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894340@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:Mariners @ Cubs
@@ -521,7 +517,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894355@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Mariners @ Cubs
@@ -534,7 +530,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894370@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Mariners @ Cubs
@@ -547,9 +543,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894380@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270510T223800Z
-DTEND:20270511T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270511T013800Z
+DTEND:20270511T043800Z
 SUMMARY:Mariners @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -560,9 +556,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894394@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270511T223800Z
-DTEND:20270512T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270512T013800Z
+DTEND:20270512T043800Z
 SUMMARY:Mariners @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -573,7 +569,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894409@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270512T200700Z
 DTEND:20270512T230700Z
 SUMMARY:Mariners @ Angels
@@ -586,163 +582,163 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894436@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270514
-DTEND;VALUE=DATE:20270515
+DTSTAMP:20261201T033339Z
+DTSTART:20270515T014000Z
+DTEND:20270515T044000Z
 SUMMARY:Pirates @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894451@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270515
-DTEND;VALUE=DATE:20270516
+DTSTAMP:20261201T033339Z
+DTSTART:20270516T014000Z
+DTEND:20270516T044000Z
 SUMMARY:Pirates @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894466@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270516
-DTEND;VALUE=DATE:20270517
+DTSTAMP:20261201T033339Z
+DTSTART:20270516T201000Z
+DTEND:20270516T231000Z
 SUMMARY:Pirates @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894476@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270517
-DTEND;VALUE=DATE:20270518
+DTSTAMP:20261201T033339Z
+DTSTART:20270518T014000Z
+DTEND:20270518T044000Z
 SUMMARY:Mariners @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894487@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270518
-DTEND;VALUE=DATE:20270519
+DTSTAMP:20261201T033339Z
+DTSTART:20270519T014000Z
+DTEND:20270519T044000Z
 SUMMARY:Mariners @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894502@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
+DTSTAMP:20261201T033339Z
+DTSTART:20270520T014000Z
+DTEND:20270520T044000Z
 SUMMARY:Mariners @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894528@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270522
+DTSTAMP:20261201T033339Z
+DTSTART:20270522T021000Z
+DTEND:20270522T051000Z
 SUMMARY:Rays @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894543@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270523
+DTSTAMP:20261201T033339Z
+DTSTART:20270523T021000Z
+DTEND:20270523T051000Z
 SUMMARY:Rays @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894558@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270523
-DTEND;VALUE=DATE:20270524
+DTSTAMP:20261201T033339Z
+DTSTART:20270523T201000Z
+DTEND:20270523T231000Z
 SUMMARY:Rays @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894564@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270525
+DTSTAMP:20261201T033339Z
+DTSTART:20270525T014000Z
+DTEND:20270525T044000Z
 SUMMARY:Athletics @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894573@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270525
-DTEND;VALUE=DATE:20270526
+DTSTAMP:20261201T033339Z
+DTSTART:20270526T014000Z
+DTEND:20270526T044000Z
 SUMMARY:Athletics @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894588@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270526
-DTEND;VALUE=DATE:20270527
+DTSTAMP:20261201T033339Z
+DTSTART:20270526T201000Z
+DTEND:20270526T231000Z
 SUMMARY:Athletics @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894623@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Mariners @ White Sox
@@ -755,7 +751,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894638@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Mariners @ White Sox
@@ -768,7 +764,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894653@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Mariners @ White Sox
@@ -781,137 +777,137 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894665@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270531
-DTEND;VALUE=DATE:20270601
+DTSTAMP:20261201T033339Z
+DTSTART:20270531T201000Z
+DTEND:20270531T231000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894680@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
+DTSTAMP:20261201T033339Z
+DTSTART:20270602T001000Z
+DTEND:20270602T031000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894695@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270602
-DTEND;VALUE=DATE:20270603
+DTSTAMP:20261201T033339Z
+DTSTART:20270603T001000Z
+DTEND:20270603T031000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894702@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270603
-DTEND;VALUE=DATE:20270604
+DTSTAMP:20261201T033339Z
+DTSTART:20270603T181000Z
+DTEND:20270603T211000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894717@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270604
-DTEND;VALUE=DATE:20270605
+DTSTAMP:20261201T033339Z
+DTSTART:20270605T021000Z
+DTEND:20270605T051000Z
 SUMMARY:Nationals @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894732@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270605
-DTEND;VALUE=DATE:20270606
+DTSTAMP:20261201T033339Z
+DTSTART:20270606T021000Z
+DTEND:20270606T051000Z
 SUMMARY:Nationals @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894746@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270606
-DTEND;VALUE=DATE:20270607
+DTSTAMP:20261201T033339Z
+DTSTART:20270606T201000Z
+DTEND:20270606T231000Z
 SUMMARY:Nationals @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894756@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270607
-DTEND;VALUE=DATE:20270608
+DTSTAMP:20261201T033339Z
+DTSTART:20270608T014000Z
+DTEND:20270608T044000Z
 SUMMARY:Cardinals @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894770@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270608
-DTEND;VALUE=DATE:20270609
+DTSTAMP:20261201T033339Z
+DTSTART:20270609T014000Z
+DTEND:20270609T044000Z
 SUMMARY:Cardinals @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894785@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
+DTSTAMP:20261201T033339Z
+DTSTART:20270609T194000Z
+DTEND:20270609T224000Z
 SUMMARY:Cardinals @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894807@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270611T231000Z
 DTEND:20270612T021000Z
 SUMMARY:Mariners @ Reds
@@ -924,7 +920,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894822@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270612T201000Z
 DTEND:20270612T231000Z
 SUMMARY:Mariners @ Reds
@@ -937,7 +933,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894837@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270613T174000Z
 DTEND:20270613T204000Z
 SUMMARY:Mariners @ Reds
@@ -950,176 +946,176 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894848@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270615
+DTSTAMP:20261201T033339Z
+DTSTART:20270614T224000Z
+DTEND:20270615T014000Z
 SUMMARY:Mariners @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894864@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270615
-DTEND;VALUE=DATE:20270616
+DTSTAMP:20261201T033339Z
+DTSTART:20270615T224000Z
+DTEND:20270616T014000Z
 SUMMARY:Mariners @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894879@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270617
+DTSTAMP:20261201T033339Z
+DTSTART:20270616T171000Z
+DTEND:20270616T201000Z
 SUMMARY:Mariners @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894882@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270617
-DTEND;VALUE=DATE:20270618
+DTSTAMP:20261201T033339Z
+DTSTART:20270618T014000Z
+DTEND:20270618T044000Z
 SUMMARY:Angels @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894888@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270618
-DTEND;VALUE=DATE:20270619
+DTSTAMP:20261201T033339Z
+DTSTART:20270619T021000Z
+DTEND:20270619T051000Z
 SUMMARY:Angels @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894903@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270619
-DTEND;VALUE=DATE:20270620
+DTSTAMP:20261201T033339Z
+DTSTART:20270620T021000Z
+DTEND:20270620T051000Z
 SUMMARY:Angels @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894918@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270620
-DTEND;VALUE=DATE:20270621
+DTSTAMP:20261201T033339Z
+DTSTART:20270620T201000Z
+DTEND:20270620T231000Z
 SUMMARY:Angels @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894939@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270621
-DTEND;VALUE=DATE:20270622
+DTSTAMP:20261201T033339Z
+DTSTART:20270622T014000Z
+DTEND:20270622T044000Z
 SUMMARY:Marlins @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894954@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270622
-DTEND;VALUE=DATE:20270623
+DTSTAMP:20261201T033339Z
+DTSTART:20270623T014000Z
+DTEND:20270623T044000Z
 SUMMARY:Marlins @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894968@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270623
-DTEND;VALUE=DATE:20270624
+DTSTAMP:20261201T033339Z
+DTSTART:20270623T201000Z
+DTEND:20270623T231000Z
 SUMMARY:Marlins @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894993@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270625
-DTEND;VALUE=DATE:20270626
+DTSTAMP:20261201T033339Z
+DTSTART:20270626T001000Z
+DTEND:20270626T031000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895008@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270626
-DTEND;VALUE=DATE:20270627
+DTSTAMP:20261201T033339Z
+DTSTART:20270626T201000Z
+DTEND:20270626T231000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895023@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270627
-DTEND;VALUE=DATE:20270628
+DTSTAMP:20261201T033339Z
+DTSTART:20270627T181000Z
+DTEND:20270627T211000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895032@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270628T230500Z
 DTEND:20270629T020500Z
 SUMMARY:Mariners @ Yankees
@@ -1132,7 +1128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895047@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270629T230500Z
 DTEND:20270630T020500Z
 SUMMARY:Mariners @ Yankees
@@ -1145,7 +1141,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895062@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270630T230500Z
 DTEND:20270701T020500Z
 SUMMARY:Mariners @ Yankees
@@ -1158,7 +1154,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895075@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270701T230500Z
 DTEND:20270702T020500Z
 SUMMARY:Mariners @ Yankees
@@ -1171,7 +1167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895088@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270702T224000Z
 DTEND:20270703T014000Z
 SUMMARY:Mariners @ Phillies
@@ -1184,7 +1180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895103@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270703T220500Z
 DTEND:20270704T010500Z
 SUMMARY:Mariners @ Phillies
@@ -1197,7 +1193,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895118@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270704T173500Z
 DTEND:20270704T203500Z
 SUMMARY:Mariners @ Phillies
@@ -1210,85 +1206,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895139@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270706
-DTEND;VALUE=DATE:20270707
+DTSTAMP:20261201T033339Z
+DTSTART:20270707T014000Z
+DTEND:20270707T044000Z
 SUMMARY:Padres @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895154@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270707
-DTEND;VALUE=DATE:20270708
+DTSTAMP:20261201T033339Z
+DTSTART:20270708T014000Z
+DTEND:20270708T044000Z
 SUMMARY:Padres @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895168@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270708
-DTEND;VALUE=DATE:20270709
+DTSTAMP:20261201T033339Z
+DTSTART:20270709T014000Z
+DTEND:20270709T044000Z
 SUMMARY:Padres @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895177@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270709
-DTEND;VALUE=DATE:20270710
+DTSTAMP:20261201T033339Z
+DTSTART:20270710T021000Z
+DTEND:20270710T051000Z
 SUMMARY:Royals @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895192@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270710
-DTEND;VALUE=DATE:20270711
+DTSTAMP:20261201T033339Z
+DTSTART:20270711T021000Z
+DTEND:20270711T051000Z
 SUMMARY:Royals @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895208@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270711
-DTEND;VALUE=DATE:20270712
+DTSTAMP:20261201T033339Z
+DTSTART:20270711T201000Z
+DTEND:20270711T231000Z
 SUMMARY:Royals @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895229@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270717T014000Z
 DTEND:20270717T044000Z
 SUMMARY:Mariners @ Padres
@@ -1301,9 +1297,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895244@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270718T004000Z
-DTEND:20270718T034000Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270717T231500Z
+DTEND:20270718T021500Z
 SUMMARY:Mariners @ Padres
 LOCATION:Petco Park\, San Diego\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Petco Park\, San Diego\, Califo
@@ -1314,7 +1310,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895259@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270718T201000Z
 DTEND:20270718T231000Z
 SUMMARY:Mariners @ Padres
@@ -1327,7 +1323,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895274@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270719T234000Z
 DTEND:20270720T024000Z
 SUMMARY:Mariners @ Royals
@@ -1340,7 +1336,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895289@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270720T234000Z
 DTEND:20270721T024000Z
 SUMMARY:Mariners @ Royals
@@ -1353,7 +1349,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895304@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270721T181000Z
 DTEND:20270721T211000Z
 SUMMARY:Mariners @ Royals
@@ -1366,124 +1362,124 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895326@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270723
-DTEND;VALUE=DATE:20270724
+DTSTAMP:20261201T033339Z
+DTSTART:20270724T021000Z
+DTEND:20270724T051000Z
 SUMMARY:Yankees @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895341@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270724
-DTEND;VALUE=DATE:20270725
+DTSTAMP:20261201T033339Z
+DTSTART:20270724T201000Z
+DTEND:20270724T231000Z
 SUMMARY:Yankees @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895356@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270725
-DTEND;VALUE=DATE:20270726
+DTSTAMP:20261201T033339Z
+DTSTART:20270725T201000Z
+DTEND:20270725T231000Z
 SUMMARY:Yankees @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895381@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270727
-DTEND;VALUE=DATE:20270728
+DTSTAMP:20261201T033339Z
+DTSTART:20270728T014000Z
+DTEND:20270728T044000Z
 SUMMARY:Brewers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895396@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270728
-DTEND;VALUE=DATE:20270729
+DTSTAMP:20261201T033339Z
+DTSTART:20270729T014000Z
+DTEND:20270729T044000Z
 SUMMARY:Brewers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895409@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270729
-DTEND;VALUE=DATE:20270730
+DTSTAMP:20261201T033339Z
+DTSTART:20270729T194000Z
+DTEND:20270729T224000Z
 SUMMARY:Brewers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895414@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270730
-DTEND;VALUE=DATE:20270731
+DTSTAMP:20261201T033339Z
+DTSTART:20270731T021000Z
+DTEND:20270731T051000Z
 SUMMARY:Orioles @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895429@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270731
-DTEND;VALUE=DATE:20270801
+DTSTAMP:20261201T033339Z
+DTSTART:20270801T014000Z
+DTEND:20270801T044000Z
 SUMMARY:Orioles @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895444@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270801
-DTEND;VALUE=DATE:20270802
+DTSTAMP:20261201T033339Z
+DTSTART:20270801T201000Z
+DTEND:20270801T231000Z
 SUMMARY:Orioles @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895473@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270803T231500Z
 DTEND:20270804T021500Z
 SUMMARY:Mariners @ Braves
@@ -1496,7 +1492,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895488@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270804T231500Z
 DTEND:20270805T021500Z
 SUMMARY:Mariners @ Braves
@@ -1509,7 +1505,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895500@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270805T231500Z
 DTEND:20270806T021500Z
 SUMMARY:Mariners @ Braves
@@ -1522,163 +1518,163 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895516@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270806
-DTEND;VALUE=DATE:20270807
+DTSTAMP:20261201T033339Z
+DTSTART:20270806T224000Z
+DTEND:20270807T014000Z
 SUMMARY:Mariners @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895531@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270807
-DTEND;VALUE=DATE:20270808
+DTSTAMP:20261201T033339Z
+DTSTART:20270807T201000Z
+DTEND:20270807T231000Z
 SUMMARY:Mariners @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895546@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270808
-DTEND;VALUE=DATE:20270809
+DTSTAMP:20261201T033339Z
+DTSTART:20270808T174000Z
+DTEND:20270808T204000Z
 SUMMARY:Mariners @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895553@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270809
-DTEND;VALUE=DATE:20270810
+DTSTAMP:20261201T033339Z
+DTSTART:20270810T014000Z
+DTEND:20270810T044000Z
 SUMMARY:Guardians @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895566@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270810
-DTEND;VALUE=DATE:20270811
+DTSTAMP:20261201T033339Z
+DTSTART:20270811T014000Z
+DTEND:20270811T044000Z
 SUMMARY:Guardians @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895581@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270811
-DTEND;VALUE=DATE:20270812
+DTSTAMP:20261201T033339Z
+DTSTART:20270811T201000Z
+DTEND:20270811T231000Z
 SUMMARY:Guardians @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895599@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270813
-DTEND;VALUE=DATE:20270814
+DTSTAMP:20261201T033339Z
+DTSTART:20270814T021000Z
+DTEND:20270814T051000Z
 SUMMARY:Tigers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895614@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270814
-DTEND;VALUE=DATE:20270815
+DTSTAMP:20261201T033339Z
+DTSTART:20270814T231500Z
+DTEND:20270815T021500Z
 SUMMARY:Tigers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895629@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270815
-DTEND;VALUE=DATE:20270816
+DTSTAMP:20261201T033339Z
+DTSTART:20270815T201000Z
+DTEND:20270815T231000Z
 SUMMARY:Tigers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895640@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270816
-DTEND;VALUE=DATE:20270817
+DTSTAMP:20261201T033339Z
+DTSTART:20270817T014000Z
+DTEND:20270817T044000Z
 SUMMARY:Angels @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895652@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270817
-DTEND;VALUE=DATE:20270818
+DTSTAMP:20261201T033339Z
+DTSTART:20270818T014000Z
+DTEND:20270818T044000Z
 SUMMARY:Angels @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895667@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270818
-DTEND;VALUE=DATE:20270819
+DTSTAMP:20261201T033339Z
+DTSTART:20270818T201000Z
+DTEND:20270818T231000Z
 SUMMARY:Angels @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895700@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270821T001000Z
 DTEND:20270821T031000Z
 SUMMARY:Mariners @ Twins
@@ -1691,7 +1687,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895715@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270821T231000Z
 DTEND:20270822T021000Z
 SUMMARY:Mariners @ Twins
@@ -1704,7 +1700,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895730@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270822T181000Z
 DTEND:20270822T211000Z
 SUMMARY:Mariners @ Twins
@@ -1717,7 +1713,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895741@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270824T001000Z
 DTEND:20270824T031000Z
 SUMMARY:Mariners @ Rangers
@@ -1730,7 +1726,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895756@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270825T001000Z
 DTEND:20270825T031000Z
 SUMMARY:Mariners @ Rangers
@@ -1743,7 +1739,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895771@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270825T184000Z
 DTEND:20270825T214000Z
 SUMMARY:Mariners @ Rangers
@@ -1756,85 +1752,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895787@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270827
-DTEND;VALUE=DATE:20270828
+DTSTAMP:20261201T033339Z
+DTSTART:20270828T021000Z
+DTEND:20270828T051000Z
 SUMMARY:Astros @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895802@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270828
-DTEND;VALUE=DATE:20270829
+DTSTAMP:20261201T033339Z
+DTSTART:20270828T231500Z
+DTEND:20270829T021500Z
 SUMMARY:Astros @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895817@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270829
-DTEND;VALUE=DATE:20270830
+DTSTAMP:20261201T033339Z
+DTSTART:20270829T201000Z
+DTEND:20270829T231000Z
 SUMMARY:Astros @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895825@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270830
-DTEND;VALUE=DATE:20270831
+DTSTAMP:20261201T033339Z
+DTSTART:20270831T014000Z
+DTEND:20270831T044000Z
 SUMMARY:Athletics @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895835@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
+DTSTAMP:20261201T033339Z
+DTSTART:20270901T014000Z
+DTEND:20270901T044000Z
 SUMMARY:Athletics @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895850@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270901
-DTEND;VALUE=DATE:20270902
+DTSTAMP:20261201T033339Z
+DTSTART:20270901T201000Z
+DTEND:20270901T231000Z
 SUMMARY:Athletics @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895882@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:Mariners @ Red Sox
@@ -1847,7 +1843,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895897@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:Mariners @ Red Sox
@@ -1860,7 +1856,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895912@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Mariners @ Red Sox
@@ -1873,7 +1869,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895928@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270906T201000Z
 DTEND:20270906T231000Z
 SUMMARY:Mariners @ Mets
@@ -1886,7 +1882,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895943@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270907T231000Z
 DTEND:20270908T021000Z
 SUMMARY:Mariners @ Mets
@@ -1899,7 +1895,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895958@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270908T231000Z
 DTEND:20270909T021000Z
 SUMMARY:Mariners @ Mets
@@ -1912,7 +1908,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895977@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270910T230500Z
 DTEND:20270911T020500Z
 SUMMARY:Mariners @ Orioles
@@ -1925,7 +1921,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895992@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270911T223500Z
 DTEND:20270912T013500Z
 SUMMARY:Mariners @ Orioles
@@ -1938,7 +1934,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896007@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270912T173500Z
 DTEND:20270912T203500Z
 SUMMARY:Mariners @ Orioles
@@ -1951,100 +1947,100 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896014@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270913
-DTEND;VALUE=DATE:20270914
+DTSTAMP:20261201T033339Z
+DTSTART:20270914T014000Z
+DTEND:20270914T044000Z
 SUMMARY:Rangers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896029@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270914
-DTEND;VALUE=DATE:20270915
+DTSTAMP:20261201T033339Z
+DTSTART:20270915T014000Z
+DTEND:20270915T044000Z
 SUMMARY:Rangers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896044@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270915
-DTEND;VALUE=DATE:20270916
+DTSTAMP:20261201T033339Z
+DTSTART:20270916T014000Z
+DTEND:20270916T044000Z
 SUMMARY:Rangers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896059@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270916
-DTEND;VALUE=DATE:20270917
+DTSTAMP:20261201T033339Z
+DTSTART:20270917T014000Z
+DTEND:20270917T044000Z
 SUMMARY:Rangers @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896074@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270917
-DTEND;VALUE=DATE:20270918
+DTSTAMP:20261201T033339Z
+DTSTART:20270918T021000Z
+DTEND:20270918T051000Z
 SUMMARY:Blue Jays @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896089@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270918
-DTEND;VALUE=DATE:20270919
+DTSTAMP:20261201T033339Z
+DTSTART:20270919T014000Z
+DTEND:20270919T044000Z
 SUMMARY:Blue Jays @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896104@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270919
-DTEND;VALUE=DATE:20270920
+DTSTAMP:20261201T033339Z
+DTSTART:20270919T201000Z
+DTEND:20270919T231000Z
 SUMMARY:Blue Jays @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896118@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270921T223800Z
-DTEND:20270922T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270922T013800Z
+DTEND:20270922T043800Z
 SUMMARY:Mariners @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -2055,9 +2051,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896133@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270922T223800Z
-DTEND:20270923T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270923T013800Z
+DTEND:20270923T043800Z
 SUMMARY:Mariners @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -2068,9 +2064,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896146@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270923T223800Z
-DTEND:20270924T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270924T013800Z
+DTEND:20270924T043800Z
 SUMMARY:Mariners @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -2081,44 +2077,41 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896161@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270924
-DTEND;VALUE=DATE:20270925
+DTSTAMP:20261201T033339Z
+DTSTART:20270925T014000Z
+DTEND:20270925T044000Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896176@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270925
-DTEND;VALUE=DATE:20270926
+DTSTAMP:20261201T033339Z
+DTSTART:20270926T020500Z
+DTEND:20270926T050500Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896191@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270926
-DTEND;VALUE=DATE:20270927
+DTSTAMP:20261201T033339Z
+DTSTART:20270926T190500Z
+DTEND:20270926T220500Z
 SUMMARY:Mariners @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

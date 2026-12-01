@@ -10,85 +10,85 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:espn-401893778@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270325
-DTEND;VALUE=DATE:20270326
+DTSTAMP:20261201T033339Z
+DTSTART:20270325T201000Z
+DTEND:20270325T231000Z
 SUMMARY:Rangers @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893784@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270326
-DTEND;VALUE=DATE:20270327
+DTSTAMP:20261201T033339Z
+DTSTART:20270326T231000Z
+DTEND:20270327T021000Z
 SUMMARY:Rangers @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893798@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270327
-DTEND;VALUE=DATE:20270328
+DTSTAMP:20261201T033339Z
+DTSTART:20270328T001000Z
+DTEND:20270328T031000Z
 SUMMARY:Rangers @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893816@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270329
-DTEND;VALUE=DATE:20270330
+DTSTAMP:20261201T033339Z
+DTSTART:20270330T001000Z
+DTEND:20270330T031000Z
 SUMMARY:Red Sox @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893831@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270330
-DTEND;VALUE=DATE:20270331
+DTSTAMP:20261201T033339Z
+DTSTART:20270331T001000Z
+DTEND:20270331T031000Z
 SUMMARY:Red Sox @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893845@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
+DTSTAMP:20261201T033339Z
+DTSTART:20270331T181000Z
+DTEND:20270331T211000Z
 SUMMARY:Red Sox @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893867@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270402T231500Z
 DTEND:20270403T021500Z
 SUMMARY:Astros @ Braves
@@ -101,7 +101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893880@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270403T231500Z
 DTEND:20270404T021500Z
 SUMMARY:Astros @ Braves
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893895@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270404T173500Z
 DTEND:20270404T203500Z
 SUMMARY:Astros @ Braves
@@ -127,7 +127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893909@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Astros @ Red Sox
@@ -140,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893923@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Astros @ Red Sox
@@ -153,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893938@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Astros @ Red Sox
@@ -166,98 +166,98 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893959@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
+DTSTAMP:20261201T033339Z
+DTSTART:20270410T001000Z
+DTEND:20270410T031000Z
 SUMMARY:Guardians @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893974@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270411
+DTSTAMP:20261201T033339Z
+DTSTART:20270410T231000Z
+DTEND:20270411T021000Z
 SUMMARY:Guardians @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893989@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
+DTSTAMP:20261201T033339Z
+DTSTART:20270411T181000Z
+DTEND:20270411T211000Z
 SUMMARY:Guardians @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894017@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270413
-DTEND;VALUE=DATE:20270414
+DTSTAMP:20261201T033339Z
+DTSTART:20270414T001000Z
+DTEND:20270414T031000Z
 SUMMARY:Blue Jays @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894032@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
+DTSTAMP:20261201T033339Z
+DTSTART:20270415T001000Z
+DTEND:20270415T031000Z
 SUMMARY:Blue Jays @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894047@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270416
+DTSTAMP:20261201T033339Z
+DTSTART:20270415T181000Z
+DTEND:20270415T211000Z
 SUMMARY:Blue Jays @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894054@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270417
+DTSTAMP:20261201T033339Z
+DTSTART:20270417T014000Z
+DTEND:20270417T044000Z
 SUMMARY:Astros @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894069@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270417T231500Z
 DTEND:20270418T021500Z
 SUMMARY:Astros @ Mariners
@@ -270,22 +270,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894084@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270418
-DTEND;VALUE=DATE:20270419
+DTSTAMP:20261201T033339Z
+DTSTART:20270418T201000Z
+DTEND:20270418T231000Z
 SUMMARY:Astros @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894097@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270419T223800Z
-DTEND:20270420T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270420T013800Z
+DTEND:20270420T043800Z
 SUMMARY:Astros @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -296,9 +296,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894106@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270420T223800Z
-DTEND:20270421T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270421T013800Z
+DTEND:20270421T043800Z
 SUMMARY:Astros @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -309,137 +309,137 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894121@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
+DTSTAMP:20261201T033339Z
+DTSTART:20270422T013800Z
+DTEND:20270422T043800Z
 SUMMARY:Astros @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
- ornia\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ornia\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894149@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270423
-DTEND;VALUE=DATE:20270424
+DTSTAMP:20261201T033339Z
+DTSTART:20270424T001000Z
+DTEND:20270424T031000Z
 SUMMARY:Yankees @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894164@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270424
-DTEND;VALUE=DATE:20270425
+DTSTAMP:20261201T033339Z
+DTSTART:20270424T231000Z
+DTEND:20270425T021000Z
 SUMMARY:Yankees @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894179@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
+DTSTAMP:20261201T033339Z
+DTSTART:20270425T181000Z
+DTEND:20270425T211000Z
 SUMMARY:Yankees @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894186@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270426
-DTEND;VALUE=DATE:20270427
+DTSTAMP:20261201T033339Z
+DTSTART:20270427T001000Z
+DTEND:20270427T031000Z
 SUMMARY:Angels @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894197@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270427
-DTEND;VALUE=DATE:20270428
+DTSTAMP:20261201T033339Z
+DTSTART:20270428T001000Z
+DTEND:20270428T031000Z
 SUMMARY:Angels @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894212@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270428
-DTEND;VALUE=DATE:20270429
+DTSTAMP:20261201T033339Z
+DTSTART:20270429T001000Z
+DTEND:20270429T031000Z
 SUMMARY:Angels @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894240@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
+DTSTAMP:20261201T033339Z
+DTSTART:20270430T231000Z
+DTEND:20270501T021000Z
 SUMMARY:Astros @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894255@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
+DTSTAMP:20261201T033339Z
+DTSTART:20270501T201000Z
+DTEND:20270501T231000Z
 SUMMARY:Astros @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894270@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
+DTSTAMP:20261201T033339Z
+DTSTART:20270502T174000Z
+DTEND:20270502T204000Z
 SUMMARY:Astros @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894283@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270504T001000Z
 DTEND:20270504T031000Z
 SUMMARY:Astros @ Rangers
@@ -452,7 +452,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894296@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270505T001000Z
 DTEND:20270505T031000Z
 SUMMARY:Astros @ Rangers
@@ -465,7 +465,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894311@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270506T001000Z
 DTEND:20270506T031000Z
 SUMMARY:Astros @ Rangers
@@ -478,7 +478,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894323@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270506T184000Z
 DTEND:20270506T214000Z
 SUMMARY:Astros @ Rangers
@@ -491,46 +491,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894345@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270507
-DTEND;VALUE=DATE:20270508
+DTSTAMP:20261201T033339Z
+DTSTART:20270508T001000Z
+DTEND:20270508T031000Z
 SUMMARY:Nationals @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894360@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270509
+DTSTAMP:20261201T033339Z
+DTSTART:20270508T231000Z
+DTEND:20270509T021000Z
 SUMMARY:Nationals @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894375@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270509
-DTEND;VALUE=DATE:20270510
+DTSTAMP:20261201T033339Z
+DTSTART:20270509T181000Z
+DTEND:20270509T211000Z
 SUMMARY:Nationals @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894377@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270510T234000Z
 DTEND:20270511T024000Z
 SUMMARY:Astros @ Twins
@@ -543,7 +543,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894387@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270511T234000Z
 DTEND:20270512T024000Z
 SUMMARY:Astros @ Twins
@@ -556,7 +556,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894402@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270512T174000Z
 DTEND:20270512T204000Z
 SUMMARY:Astros @ Twins
@@ -569,141 +569,137 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894426@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270514
-DTEND;VALUE=DATE:20270515
+DTSTAMP:20261201T033339Z
+DTSTART:20270515T001000Z
+DTEND:20270515T031000Z
 SUMMARY:Cubs @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894441@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270515
-DTEND;VALUE=DATE:20270516
+DTSTAMP:20261201T033339Z
+DTSTART:20270515T231000Z
+DTEND:20270516T021000Z
 SUMMARY:Cubs @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894456@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270516
-DTEND;VALUE=DATE:20270517
+DTSTAMP:20261201T033339Z
+DTSTART:20270516T181000Z
+DTEND:20270516T211000Z
 SUMMARY:Cubs @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894477@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270517
-DTEND;VALUE=DATE:20270518
+DTSTAMP:20261201T033339Z
+DTSTART:20270518T001000Z
+DTEND:20270518T031000Z
 SUMMARY:Rays @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894490@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270518
-DTEND;VALUE=DATE:20270519
+DTSTAMP:20261201T033339Z
+DTSTART:20270519T001000Z
+DTEND:20270519T031000Z
 SUMMARY:Rays @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894505@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
+DTSTAMP:20261201T033339Z
+DTSTART:20270519T181000Z
+DTEND:20270519T211000Z
 SUMMARY:Rays @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894512@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270520
-DTEND;VALUE=DATE:20270521
+DTSTAMP:20261201T033339Z
+DTSTART:20270521T014000Z
+DTEND:20270521T044000Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894523@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270522
+DTSTAMP:20261201T033339Z
+DTSTART:20270522T014000Z
+DTEND:20270522T044000Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894538@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270523
+DTSTAMP:20261201T033339Z
+DTSTART:20270523T020500Z
+DTEND:20270523T050500Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894553@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270523
-DTEND;VALUE=DATE:20270524
+DTSTAMP:20261201T033339Z
+DTSTART:20270523T200500Z
+DTEND:20270523T230500Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894578@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270526T004000Z
 DTEND:20270526T034000Z
 SUMMARY:Astros @ Rockies
@@ -716,7 +712,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894593@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270527T004000Z
 DTEND:20270527T034000Z
 SUMMARY:Astros @ Rockies
@@ -729,7 +725,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894602@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270527T191000Z
 DTEND:20270527T221000Z
 SUMMARY:Astros @ Rockies
@@ -742,293 +738,293 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894610@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270529
+DTSTAMP:20261201T033339Z
+DTSTART:20270529T001000Z
+DTEND:20270529T031000Z
 SUMMARY:Athletics @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894625@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270529
-DTEND;VALUE=DATE:20270530
+DTSTAMP:20261201T033339Z
+DTSTART:20270529T201000Z
+DTEND:20270529T231000Z
 SUMMARY:Athletics @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894640@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270530
-DTEND;VALUE=DATE:20270531
+DTSTAMP:20261201T033339Z
+DTSTART:20270530T181000Z
+DTEND:20270530T211000Z
 SUMMARY:Athletics @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894665@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270531
-DTEND;VALUE=DATE:20270601
+DTSTAMP:20261201T033339Z
+DTSTART:20270531T201000Z
+DTEND:20270531T231000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894680@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
+DTSTAMP:20261201T033339Z
+DTSTART:20270602T001000Z
+DTEND:20270602T031000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894695@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270602
-DTEND;VALUE=DATE:20270603
+DTSTAMP:20261201T033339Z
+DTSTART:20270603T001000Z
+DTEND:20270603T031000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894702@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270603
-DTEND;VALUE=DATE:20270604
+DTSTAMP:20261201T033339Z
+DTSTART:20270603T181000Z
+DTEND:20270603T211000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894707@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270604
-DTEND;VALUE=DATE:20270605
+DTSTAMP:20261201T033339Z
+DTSTART:20270604T224000Z
+DTEND:20270605T014000Z
 SUMMARY:Astros @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894722@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270605
-DTEND;VALUE=DATE:20270606
+DTSTAMP:20261201T033339Z
+DTSTART:20270605T201000Z
+DTEND:20270605T231000Z
 SUMMARY:Astros @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894736@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270606
-DTEND;VALUE=DATE:20270607
+DTSTAMP:20261201T033339Z
+DTSTART:20270606T174000Z
+DTEND:20270606T204000Z
 SUMMARY:Astros @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894764@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270608
-DTEND;VALUE=DATE:20270609
+DTSTAMP:20261201T033339Z
+DTSTART:20270608T224000Z
+DTEND:20270609T014000Z
 SUMMARY:Astros @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894779@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
+DTSTAMP:20261201T033339Z
+DTSTART:20270609T224000Z
+DTEND:20270610T014000Z
 SUMMARY:Astros @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894792@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270610
-DTEND;VALUE=DATE:20270611
+DTSTAMP:20261201T033339Z
+DTSTART:20270610T163500Z
+DTEND:20270610T193500Z
 SUMMARY:Astros @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894802@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270611
-DTEND;VALUE=DATE:20270612
+DTSTAMP:20261201T033339Z
+DTSTART:20270611T224000Z
+DTEND:20270612T014000Z
 SUMMARY:Astros @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894817@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270612
-DTEND;VALUE=DATE:20270613
+DTSTAMP:20261201T033339Z
+DTSTART:20270612T171000Z
+DTEND:20270612T201000Z
 SUMMARY:Astros @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894832@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270613
-DTEND;VALUE=DATE:20270614
+DTSTAMP:20261201T033339Z
+DTSTART:20270613T174000Z
+DTEND:20270613T204000Z
 SUMMARY:Astros @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894841@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270615
+DTSTAMP:20261201T033339Z
+DTSTART:20270615T001000Z
+DTEND:20270615T031000Z
 SUMMARY:White Sox @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894854@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270615
-DTEND;VALUE=DATE:20270616
+DTSTAMP:20261201T033339Z
+DTSTART:20270616T001000Z
+DTEND:20270616T031000Z
 SUMMARY:White Sox @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894869@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270617
+DTSTAMP:20261201T033339Z
+DTSTART:20270616T181000Z
+DTEND:20270616T211000Z
 SUMMARY:White Sox @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894894@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270618
-DTEND;VALUE=DATE:20270619
+DTSTAMP:20261201T033339Z
+DTSTART:20270619T001000Z
+DTEND:20270619T031000Z
 SUMMARY:Royals @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894909@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270619
-DTEND;VALUE=DATE:20270620
+DTSTAMP:20261201T033339Z
+DTSTART:20270619T231500Z
+DTEND:20270620T021500Z
 SUMMARY:Royals @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894924@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270620
-DTEND;VALUE=DATE:20270621
+DTSTAMP:20261201T033339Z
+DTSTART:20270620T181000Z
+DTEND:20270620T211000Z
 SUMMARY:Royals @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894938@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270622
 SUMMARY:Astros @ Guardians
@@ -1041,7 +1037,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894952@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Astros @ Guardians
@@ -1054,7 +1050,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894966@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:Astros @ Guardians
@@ -1067,46 +1063,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894993@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270625
-DTEND;VALUE=DATE:20270626
+DTSTAMP:20261201T033339Z
+DTSTART:20270626T001000Z
+DTEND:20270626T031000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895008@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270626
-DTEND;VALUE=DATE:20270627
+DTSTAMP:20261201T033339Z
+DTSTART:20270626T201000Z
+DTEND:20270626T231000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895023@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270627
-DTEND;VALUE=DATE:20270628
+DTSTAMP:20261201T033339Z
+DTSTART:20270627T181000Z
+DTEND:20270627T211000Z
 SUMMARY:Mariners @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895028@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270628T234000Z
 DTEND:20270629T024000Z
 SUMMARY:Astros @ Royals
@@ -1119,7 +1115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895042@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270629T234000Z
 DTEND:20270630T024000Z
 SUMMARY:Astros @ Royals
@@ -1132,7 +1128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895057@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270630T234000Z
 DTEND:20270701T024000Z
 SUMMARY:Astros @ Royals
@@ -1145,7 +1141,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895071@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270701T234000Z
 DTEND:20270702T024000Z
 SUMMARY:Astros @ Royals
@@ -1158,7 +1154,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895083@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270702T230500Z
 DTEND:20270703T020500Z
 SUMMARY:Astros @ Yankees
@@ -1171,7 +1167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895098@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270703T173500Z
 DTEND:20270703T203500Z
 SUMMARY:Astros @ Yankees
@@ -1184,7 +1180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895113@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270704T173500Z
 DTEND:20270704T203500Z
 SUMMARY:Astros @ Yankees
@@ -1197,85 +1193,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895132@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270706
-DTEND;VALUE=DATE:20270707
+DTSTAMP:20261201T033339Z
+DTSTART:20270707T001000Z
+DTEND:20270707T031000Z
 SUMMARY:Reds @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895147@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270707
-DTEND;VALUE=DATE:20270708
+DTSTAMP:20261201T033339Z
+DTSTART:20270708T001000Z
+DTEND:20270708T031000Z
 SUMMARY:Reds @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895162@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270708
-DTEND;VALUE=DATE:20270709
+DTSTAMP:20261201T033339Z
+DTSTART:20270709T001000Z
+DTEND:20270709T031000Z
 SUMMARY:Reds @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895184@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270709
-DTEND;VALUE=DATE:20270710
+DTSTAMP:20261201T033339Z
+DTSTART:20270710T001000Z
+DTEND:20270710T031000Z
 SUMMARY:Giants @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895200@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270710
-DTEND;VALUE=DATE:20270711
+DTSTAMP:20261201T033339Z
+DTSTART:20270710T201000Z
+DTEND:20270710T231000Z
 SUMMARY:Giants @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895215@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270711
-DTEND;VALUE=DATE:20270712
+DTSTAMP:20261201T033339Z
+DTSTART:20270711T181000Z
+DTEND:20270711T211000Z
 SUMMARY:Giants @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895225@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270717T001000Z
 DTEND:20270717T031000Z
 SUMMARY:Astros @ Rangers
@@ -1288,7 +1284,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895240@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270717T231000Z
 DTEND:20270718T021000Z
 SUMMARY:Astros @ Rangers
@@ -1301,7 +1297,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895255@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270718T184000Z
 DTEND:20270718T214000Z
 SUMMARY:Astros @ Rangers
@@ -1314,7 +1310,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895269@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270719T223500Z
 DTEND:20270720T013500Z
 SUMMARY:Astros @ Orioles
@@ -1327,7 +1323,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895284@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270720T223500Z
 DTEND:20270721T013500Z
 SUMMARY:Astros @ Orioles
@@ -1340,7 +1336,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895299@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270721T223500Z
 DTEND:20270722T013500Z
 SUMMARY:Astros @ Orioles
@@ -1353,137 +1349,137 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895322@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270723
-DTEND;VALUE=DATE:20270724
+DTSTAMP:20261201T033339Z
+DTSTART:20270724T001000Z
+DTEND:20270724T031000Z
 SUMMARY:Rockies @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895337@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270724
-DTEND;VALUE=DATE:20270725
+DTSTAMP:20261201T033339Z
+DTSTART:20270724T231000Z
+DTEND:20270725T021000Z
 SUMMARY:Rockies @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895352@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270725
-DTEND;VALUE=DATE:20270726
+DTSTAMP:20261201T033339Z
+DTSTART:20270725T181000Z
+DTEND:20270725T211000Z
 SUMMARY:Rockies @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895363@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270726
-DTEND;VALUE=DATE:20270727
+DTSTAMP:20261201T033339Z
+DTSTART:20270727T001000Z
+DTEND:20270727T031000Z
 SUMMARY:Tigers @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895377@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270727
-DTEND;VALUE=DATE:20270728
+DTSTAMP:20261201T033339Z
+DTSTART:20270728T001000Z
+DTEND:20270728T031000Z
 SUMMARY:Tigers @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895392@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270728
-DTEND;VALUE=DATE:20270729
+DTSTAMP:20261201T033339Z
+DTSTART:20270729T001000Z
+DTEND:20270729T031000Z
 SUMMARY:Tigers @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895407@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270729
-DTEND;VALUE=DATE:20270730
+DTSTAMP:20261201T033339Z
+DTSTART:20270729T181000Z
+DTEND:20270729T211000Z
 SUMMARY:Tigers @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895421@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270730
-DTEND;VALUE=DATE:20270731
+DTSTAMP:20261201T033339Z
+DTSTART:20270731T001000Z
+DTEND:20270731T031000Z
 SUMMARY:Padres @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895436@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270731
-DTEND;VALUE=DATE:20270801
+DTSTAMP:20261201T033339Z
+DTSTART:20270731T231500Z
+DTEND:20270801T021500Z
 SUMMARY:Padres @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895451@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270801
-DTEND;VALUE=DATE:20270802
+DTSTAMP:20261201T033339Z
+DTSTART:20270801T181000Z
+DTEND:20270801T211000Z
 SUMMARY:Padres @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895468@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
 SUMMARY:Astros @ Dodgers
@@ -1496,7 +1492,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895483@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:Astros @ Dodgers
@@ -1509,7 +1505,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895497@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270806
 SUMMARY:Astros @ Dodgers
@@ -1522,163 +1518,163 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895510@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270806
-DTEND;VALUE=DATE:20270807
+DTSTAMP:20261201T033339Z
+DTSTART:20270807T014000Z
+DTEND:20270807T044000Z
 SUMMARY:Astros @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895525@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270807
-DTEND;VALUE=DATE:20270808
+DTSTAMP:20261201T033339Z
+DTSTART:20270807T231500Z
+DTEND:20270808T021500Z
 SUMMARY:Astros @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895540@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270808
-DTEND;VALUE=DATE:20270809
+DTSTAMP:20261201T033339Z
+DTSTART:20270808T201000Z
+DTEND:20270808T231000Z
 SUMMARY:Astros @ Diamondbacks
 LOCATION:Chase Field\, Phoenix\, Arizona
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Chase Field\, Phoenix\, Arizona
- \nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial ca
- lendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ \nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may cha
+ nge.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895562@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270810
-DTEND;VALUE=DATE:20270811
+DTSTAMP:20261201T033339Z
+DTSTART:20270811T001000Z
+DTEND:20270811T031000Z
 SUMMARY:Orioles @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895577@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270811
-DTEND;VALUE=DATE:20270812
+DTSTAMP:20261201T033339Z
+DTSTART:20270812T001000Z
+DTEND:20270812T031000Z
 SUMMARY:Orioles @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895590@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270812
-DTEND;VALUE=DATE:20270813
+DTSTAMP:20261201T033339Z
+DTSTART:20270812T201000Z
+DTEND:20270812T231000Z
 SUMMARY:Orioles @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895601@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270813
-DTEND;VALUE=DATE:20270814
+DTSTAMP:20261201T033339Z
+DTSTART:20270814T001000Z
+DTEND:20270814T031000Z
 SUMMARY:Twins @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895616@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270814
-DTEND;VALUE=DATE:20270815
+DTSTAMP:20261201T033339Z
+DTSTART:20270814T231900Z
+DTEND:20270815T021900Z
 SUMMARY:Twins @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895631@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270815
-DTEND;VALUE=DATE:20270816
+DTSTAMP:20261201T033339Z
+DTSTART:20270815T181000Z
+DTEND:20270815T211000Z
 SUMMARY:Twins @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895659@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270817
-DTEND;VALUE=DATE:20270818
+DTSTAMP:20261201T033339Z
+DTSTART:20270818T001000Z
+DTEND:20270818T031000Z
 SUMMARY:Mets @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895674@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270818
-DTEND;VALUE=DATE:20270819
+DTSTAMP:20261201T033339Z
+DTSTART:20270819T001000Z
+DTEND:20270819T031000Z
 SUMMARY:Mets @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895684@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270819
-DTEND;VALUE=DATE:20270820
+DTSTAMP:20261201T033339Z
+DTSTART:20270819T201000Z
+DTEND:20270819T231000Z
 SUMMARY:Mets @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895694@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270820T234000Z
 DTEND:20270821T024000Z
 SUMMARY:Astros @ Brewers
@@ -1691,9 +1687,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895709@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270821T231000Z
-DTEND:20270822T021000Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270821T231500Z
+DTEND:20270822T021500Z
 SUMMARY:Astros @ Brewers
 LOCATION:American Family Field\, Milwaukee\, Wisconsin
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: American Family Field\, Milwauk
@@ -1704,7 +1700,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895724@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270822T181000Z
 DTEND:20270822T211000Z
 SUMMARY:Astros @ Brewers
@@ -1717,7 +1713,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895748@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Astros @ White Sox
@@ -1730,7 +1726,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895763@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:Astros @ White Sox
@@ -1743,7 +1739,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895776@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:Astros @ White Sox
@@ -1756,124 +1752,124 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895787@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270827
-DTEND;VALUE=DATE:20270828
+DTSTAMP:20261201T033339Z
+DTSTART:20270828T021000Z
+DTEND:20270828T051000Z
 SUMMARY:Astros @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895802@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270828
-DTEND;VALUE=DATE:20270829
+DTSTAMP:20261201T033339Z
+DTSTART:20270828T231500Z
+DTEND:20270829T021500Z
 SUMMARY:Astros @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895817@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270829
-DTEND;VALUE=DATE:20270830
+DTSTAMP:20261201T033339Z
+DTSTART:20270829T201000Z
+DTEND:20270829T231000Z
 SUMMARY:Astros @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895846@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
+DTSTAMP:20261201T033339Z
+DTSTART:20270901T001000Z
+DTEND:20270901T031000Z
 SUMMARY:Rangers @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895861@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270901
-DTEND;VALUE=DATE:20270902
+DTSTAMP:20261201T033339Z
+DTSTART:20270902T001000Z
+DTEND:20270902T031000Z
 SUMMARY:Rangers @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895870@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270902
-DTEND;VALUE=DATE:20270903
+DTSTAMP:20261201T033339Z
+DTSTART:20270902T181000Z
+DTEND:20270902T211000Z
 SUMMARY:Rangers @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895873@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270903
-DTEND;VALUE=DATE:20270904
+DTSTAMP:20261201T033339Z
+DTSTART:20270904T001000Z
+DTEND:20270904T031000Z
 SUMMARY:Athletics @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895888@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270904
-DTEND;VALUE=DATE:20270905
+DTSTAMP:20261201T033339Z
+DTSTART:20270904T231000Z
+DTEND:20270905T021000Z
 SUMMARY:Athletics @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895903@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270905
-DTEND;VALUE=DATE:20270906
+DTSTAMP:20261201T033339Z
+DTSTART:20270905T181000Z
+DTEND:20270905T211000Z
 SUMMARY:Athletics @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895921@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270906T181500Z
 DTEND:20270906T211500Z
 SUMMARY:Astros @ Cardinals
@@ -1886,7 +1882,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895936@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270907T234500Z
 DTEND:20270908T024500Z
 SUMMARY:Astros @ Cardinals
@@ -1899,7 +1895,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895951@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270908T171500Z
 DTEND:20270908T201500Z
 SUMMARY:Astros @ Cardinals
@@ -1912,181 +1908,178 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895969@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
+DTSTAMP:20261201T033339Z
+DTSTART:20270910T230700Z
+DTEND:20270911T020700Z
 SUMMARY:Astros @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895984@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270911
-DTEND;VALUE=DATE:20270912
+DTSTAMP:20261201T033339Z
+DTSTART:20270911T190700Z
+DTEND:20270911T220700Z
 SUMMARY:Astros @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895999@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270912
-DTEND;VALUE=DATE:20270913
+DTSTAMP:20261201T033339Z
+DTSTART:20270912T173700Z
+DTEND:20270912T203700Z
 SUMMARY:Astros @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896009@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270913
-DTEND;VALUE=DATE:20270914
+DTSTAMP:20261201T033339Z
+DTSTART:20270914T001000Z
+DTEND:20270914T031000Z
 SUMMARY:Angels @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896016@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270914
-DTEND;VALUE=DATE:20270915
+DTSTAMP:20261201T033339Z
+DTSTART:20270915T001000Z
+DTEND:20270915T031000Z
 SUMMARY:Angels @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896031@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270915
-DTEND;VALUE=DATE:20270916
+DTSTAMP:20261201T033339Z
+DTSTART:20270916T001000Z
+DTEND:20270916T031000Z
 SUMMARY:Angels @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896046@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270916
-DTEND;VALUE=DATE:20270917
+DTSTAMP:20261201T033339Z
+DTSTART:20270917T001000Z
+DTEND:20270917T031000Z
 SUMMARY:Angels @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896071@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270917
-DTEND;VALUE=DATE:20270918
+DTSTAMP:20261201T033339Z
+DTSTART:20270918T001000Z
+DTEND:20270918T031000Z
 SUMMARY:Phillies @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896086@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270918
-DTEND;VALUE=DATE:20270919
+DTSTAMP:20261201T033339Z
+DTSTART:20270918T231000Z
+DTEND:20270919T021000Z
 SUMMARY:Phillies @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896101@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270919
-DTEND;VALUE=DATE:20270920
+DTSTAMP:20261201T033339Z
+DTSTART:20270919T181000Z
+DTEND:20270919T211000Z
 SUMMARY:Phillies @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896110@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270921
-DTEND;VALUE=DATE:20270922
+DTSTAMP:20261201T033339Z
+DTSTART:20270922T014000Z
+DTEND:20270922T044000Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896125@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270922
-DTEND;VALUE=DATE:20270923
+DTSTAMP:20261201T033339Z
+DTSTART:20270923T014000Z
+DTEND:20270923T044000Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896139@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270923
-DTEND;VALUE=DATE:20270924
+DTSTAMP:20261201T033339Z
+DTSTART:20270924T014000Z
+DTEND:20270924T044000Z
 SUMMARY:Astros @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896153@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270924T223800Z
-DTEND:20270925T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270925T013800Z
+DTEND:20270925T043800Z
 SUMMARY:Astros @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -2097,9 +2090,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896168@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270925T223800Z
-DTEND:20270926T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270926T013800Z
+DTEND:20270926T043800Z
 SUMMARY:Astros @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -2110,7 +2103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896183@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270926T191000Z
 DTEND:20270926T221000Z
 SUMMARY:Astros @ Angels

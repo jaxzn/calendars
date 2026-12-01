@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:espn-401893779@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270325T173500Z
 DTEND:20270325T203500Z
 SUMMARY:Blue Jays @ Yankees
@@ -23,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893799@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270327T173500Z
 DTEND:20270327T203500Z
 SUMMARY:Blue Jays @ Yankees
@@ -36,7 +36,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893811@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270328T173500Z
 DTEND:20270328T203500Z
 SUMMARY:Blue Jays @ Yankees
@@ -49,7 +49,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893826@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270329T190500Z
 DTEND:20270329T220500Z
 SUMMARY:Blue Jays @ Orioles
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893855@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270331T223500Z
 DTEND:20270401T013500Z
 SUMMARY:Blue Jays @ Orioles
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893862@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270401T173500Z
 DTEND:20270401T203500Z
 SUMMARY:Blue Jays @ Orioles
@@ -88,241 +88,241 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893872@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
+DTSTAMP:20261201T033339Z
+DTSTART:20270402T230700Z
+DTEND:20270403T020700Z
 SUMMARY:Mariners @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893887@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
+DTSTAMP:20261201T033339Z
+DTSTART:20270403T190700Z
+DTEND:20270403T220700Z
 SUMMARY:Mariners @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893902@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270405
+DTSTAMP:20261201T033339Z
+DTSTART:20270404T173700Z
+DTEND:20270404T203700Z
 SUMMARY:Mariners @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893913@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270405
-DTEND;VALUE=DATE:20270406
+DTSTAMP:20261201T033339Z
+DTSTART:20270405T230700Z
+DTEND:20270406T020700Z
 SUMMARY:Brewers @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893927@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270406
-DTEND;VALUE=DATE:20270407
+DTSTAMP:20261201T033339Z
+DTSTART:20270406T230700Z
+DTEND:20270407T020700Z
 SUMMARY:Brewers @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893942@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
+DTSTAMP:20261201T033339Z
+DTSTART:20270407T190700Z
+DTEND:20270407T220700Z
 SUMMARY:Brewers @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893968@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
+DTSTAMP:20261201T033339Z
+DTSTART:20270409T224000Z
+DTEND:20270410T014000Z
 SUMMARY:Blue Jays @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893983@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270411
+DTSTAMP:20261201T033339Z
+DTSTART:20270410T201000Z
+DTEND:20270410T231000Z
 SUMMARY:Blue Jays @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401893998@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
+DTSTAMP:20261201T033339Z
+DTSTART:20270411T174000Z
+DTEND:20270411T204000Z
 SUMMARY:Blue Jays @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894017@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270413
-DTEND;VALUE=DATE:20270414
+DTSTAMP:20261201T033339Z
+DTSTART:20270414T001000Z
+DTEND:20270414T031000Z
 SUMMARY:Blue Jays @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894032@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
+DTSTAMP:20261201T033339Z
+DTSTART:20270415T001000Z
+DTEND:20270415T031000Z
 SUMMARY:Blue Jays @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894047@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270416
+DTSTAMP:20261201T033339Z
+DTSTART:20270415T181000Z
+DTEND:20270415T211000Z
 SUMMARY:Blue Jays @ Astros
 LOCATION:Daikin Park\, Houston\, Texas
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Daikin Park\, Houston\, Texas\n
- Date/time not yet set by the MLB\; this is a placeholder.\nUnofficial cale
- ndar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
+ e.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894048@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270417
+DTSTAMP:20261201T033339Z
+DTSTART:20270416T230700Z
+DTEND:20270417T020700Z
 SUMMARY:Athletics @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894063@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
+DTSTAMP:20261201T033339Z
+DTSTART:20270417T190700Z
+DTEND:20270417T220700Z
 SUMMARY:Athletics @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894078@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270418
-DTEND;VALUE=DATE:20270419
+DTSTAMP:20261201T033339Z
+DTSTART:20270418T173700Z
+DTEND:20270418T203700Z
 SUMMARY:Athletics @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894104@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270421
+DTSTAMP:20261201T033339Z
+DTSTART:20270420T230700Z
+DTEND:20270421T020700Z
 SUMMARY:Guardians @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894119@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
+DTSTAMP:20261201T033339Z
+DTSTART:20270421T230700Z
+DTEND:20270422T020700Z
 SUMMARY:Guardians @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894132@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270422
-DTEND;VALUE=DATE:20270423
+DTSTAMP:20261201T033339Z
+DTSTART:20270422T170700Z
+DTEND:20270422T200700Z
 SUMMARY:Guardians @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894155@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270424T001500Z
 DTEND:20270424T031500Z
 SUMMARY:Blue Jays @ Cardinals
@@ -335,7 +335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894170@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270424T201500Z
 DTEND:20270424T231500Z
 SUMMARY:Blue Jays @ Cardinals
@@ -348,7 +348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894185@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270425T181500Z
 DTEND:20270425T211500Z
 SUMMARY:Blue Jays @ Cardinals
@@ -361,7 +361,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894196@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270426T231000Z
 DTEND:20270427T021000Z
 SUMMARY:Blue Jays @ Mets
@@ -374,7 +374,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894211@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270427T231000Z
 DTEND:20270428T021000Z
 SUMMARY:Blue Jays @ Mets
@@ -387,7 +387,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894226@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270428T171000Z
 DTEND:20270428T201000Z
 SUMMARY:Blue Jays @ Mets
@@ -400,46 +400,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894246@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
+DTSTAMP:20261201T033339Z
+DTSTART:20270430T230700Z
+DTEND:20270501T020700Z
 SUMMARY:Rays @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894261@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
+DTSTAMP:20261201T033339Z
+DTSTART:20270501T190700Z
+DTEND:20270501T220700Z
 SUMMARY:Rays @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894276@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
+DTSTAMP:20261201T033339Z
+DTSTART:20270502T173700Z
+DTEND:20270502T203700Z
 SUMMARY:Rays @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894289@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Blue Jays @ Red Sox
@@ -452,7 +452,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894304@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Blue Jays @ Red Sox
@@ -465,7 +465,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894319@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Blue Jays @ Red Sox
@@ -478,7 +478,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894344@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270507T234000Z
 DTEND:20270508T024000Z
 SUMMARY:Blue Jays @ Royals
@@ -491,7 +491,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894359@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270508T231000Z
 DTEND:20270509T021000Z
 SUMMARY:Blue Jays @ Royals
@@ -504,7 +504,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894374@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270509T181000Z
 DTEND:20270509T211000Z
 SUMMARY:Blue Jays @ Royals
@@ -517,111 +517,111 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894376@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270510
-DTEND;VALUE=DATE:20270511
+DTSTAMP:20261201T033339Z
+DTSTART:20270510T230700Z
+DTEND:20270511T020700Z
 SUMMARY:Red Sox @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894384@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270511
-DTEND;VALUE=DATE:20270512
+DTSTAMP:20261201T033339Z
+DTSTART:20270511T230700Z
+DTEND:20270512T020700Z
 SUMMARY:Red Sox @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894399@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270512
-DTEND;VALUE=DATE:20270513
+DTSTAMP:20261201T033339Z
+DTSTART:20270512T230700Z
+DTEND:20270513T020700Z
 SUMMARY:Red Sox @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894414@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270513
-DTEND;VALUE=DATE:20270514
+DTSTAMP:20261201T033339Z
+DTSTART:20270513T230700Z
+DTEND:20270514T020700Z
 SUMMARY:Red Sox @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894425@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270514
-DTEND;VALUE=DATE:20270515
+DTSTAMP:20261201T033339Z
+DTSTART:20270514T230700Z
+DTEND:20270515T020700Z
 SUMMARY:Orioles @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894440@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270515
-DTEND;VALUE=DATE:20270516
+DTSTAMP:20261201T033339Z
+DTSTART:20270515T190700Z
+DTEND:20270515T220700Z
 SUMMARY:Orioles @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894455@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270516
-DTEND;VALUE=DATE:20270517
+DTSTAMP:20261201T033339Z
+DTSTART:20270516T173700Z
+DTEND:20270516T203700Z
 SUMMARY:Orioles @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894468@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270517
-DTEND;VALUE=DATE:20270518
+DTSTAMP:20261201T033339Z
+DTSTART:20270517T170700Z
+DTEND:20270517T200700Z
 SUMMARY:Orioles @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894491@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270519T001000Z
 DTEND:20270519T031000Z
 SUMMARY:Blue Jays @ Rangers
@@ -634,7 +634,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894506@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270520T001000Z
 DTEND:20270520T031000Z
 SUMMARY:Blue Jays @ Rangers
@@ -647,7 +647,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894515@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270520T184000Z
 DTEND:20270520T214000Z
 SUMMARY:Blue Jays @ Rangers
@@ -660,7 +660,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894530@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270521T224000Z
 DTEND:20270522T014000Z
 SUMMARY:Blue Jays @ Reds
@@ -673,7 +673,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894545@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270522T201000Z
 DTEND:20270522T231000Z
 SUMMARY:Blue Jays @ Reds
@@ -686,7 +686,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894560@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270523T174000Z
 DTEND:20270523T204000Z
 SUMMARY:Blue Jays @ Reds
@@ -699,85 +699,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894581@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270525
-DTEND;VALUE=DATE:20270526
+DTSTAMP:20261201T033339Z
+DTSTART:20270525T230700Z
+DTEND:20270526T020700Z
 SUMMARY:Yankees @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894596@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270526
-DTEND;VALUE=DATE:20270527
+DTSTAMP:20261201T033339Z
+DTSTART:20270526T230700Z
+DTEND:20270527T020700Z
 SUMMARY:Yankees @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894605@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270527
-DTEND;VALUE=DATE:20270528
+DTSTAMP:20261201T033339Z
+DTSTART:20270527T230700Z
+DTEND:20270528T020700Z
 SUMMARY:Yankees @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894619@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270529
+DTSTAMP:20261201T033339Z
+DTSTART:20270528T230700Z
+DTEND:20270529T020700Z
 SUMMARY:Twins @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894634@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270529
-DTEND;VALUE=DATE:20270530
+DTSTAMP:20261201T033339Z
+DTSTART:20270529T190700Z
+DTEND:20270529T220700Z
 SUMMARY:Twins @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894649@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270530
-DTEND;VALUE=DATE:20270531
+DTSTAMP:20261201T033339Z
+DTSTART:20270530T173700Z
+DTEND:20270530T203700Z
 SUMMARY:Twins @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894667@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270531T220500Z
 DTEND:20270601T010500Z
 SUMMARY:Blue Jays @ Phillies
@@ -790,7 +790,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894682@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270601T224000Z
 DTEND:20270602T014000Z
 SUMMARY:Blue Jays @ Phillies
@@ -803,7 +803,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894697@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270602T224000Z
 DTEND:20270603T014000Z
 SUMMARY:Blue Jays @ Phillies
@@ -816,319 +816,319 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894716@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270604
-DTEND;VALUE=DATE:20270605
+DTSTAMP:20261201T033339Z
+DTSTART:20270604T224000Z
+DTEND:20270605T014000Z
 SUMMARY:Blue Jays @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894731@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270605
-DTEND;VALUE=DATE:20270606
+DTSTAMP:20261201T033339Z
+DTSTART:20270605T200500Z
+DTEND:20270605T230500Z
 SUMMARY:Blue Jays @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894745@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270606
-DTEND;VALUE=DATE:20270607
+DTSTAMP:20261201T033339Z
+DTSTART:20270606T173500Z
+DTEND:20270606T203500Z
 SUMMARY:Blue Jays @ Pirates
 LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: PNC Park\, Pittsburgh\, Pennsyl
- vania\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ vania\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894759@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270608
-DTEND;VALUE=DATE:20270609
+DTSTAMP:20261201T033339Z
+DTSTART:20270608T230700Z
+DTEND:20270609T020700Z
 SUMMARY:Diamondbacks @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894774@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
+DTSTAMP:20261201T033339Z
+DTSTART:20270609T230700Z
+DTEND:20270610T020700Z
 SUMMARY:Diamondbacks @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894788@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270610
-DTEND;VALUE=DATE:20270611
+DTSTAMP:20261201T033339Z
+DTSTART:20270610T230700Z
+DTEND:20270611T020700Z
 SUMMARY:Diamondbacks @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894804@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270611
-DTEND;VALUE=DATE:20270612
+DTSTAMP:20261201T033339Z
+DTSTART:20270611T230700Z
+DTEND:20270612T020700Z
 SUMMARY:Phillies @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894819@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270612
-DTEND;VALUE=DATE:20270613
+DTSTAMP:20261201T033339Z
+DTSTART:20270612T190700Z
+DTEND:20270612T220700Z
 SUMMARY:Phillies @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894834@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270613
-DTEND;VALUE=DATE:20270614
+DTSTAMP:20261201T033339Z
+DTSTART:20270613T173700Z
+DTEND:20270613T203700Z
 SUMMARY:Phillies @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894850@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270615
+DTSTAMP:20261201T033339Z
+DTSTART:20270614T224000Z
+DTEND:20270615T014000Z
 SUMMARY:Blue Jays @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894865@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270615
-DTEND;VALUE=DATE:20270616
+DTSTAMP:20261201T033339Z
+DTSTART:20270615T224000Z
+DTEND:20270616T014000Z
 SUMMARY:Blue Jays @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894880@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270617
+DTSTAMP:20261201T033339Z
+DTSTART:20270616T164000Z
+DTEND:20270616T194000Z
 SUMMARY:Blue Jays @ Marlins
 LOCATION:loanDepot park\, Miami\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: loanDepot park\, Miami\, Florid
- a\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial c
- alendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ a\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may ch
+ ange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894901@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270618
-DTEND;VALUE=DATE:20270619
+DTSTAMP:20261201T033339Z
+DTSTART:20270618T224000Z
+DTEND:20270619T014000Z
 SUMMARY:Blue Jays @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894916@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270619
-DTEND;VALUE=DATE:20270620
+DTSTAMP:20261201T033339Z
+DTSTART:20270619T171000Z
+DTEND:20270619T201000Z
 SUMMARY:Blue Jays @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894931@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270620
-DTEND;VALUE=DATE:20270621
+DTSTAMP:20261201T033339Z
+DTSTART:20270620T174000Z
+DTEND:20270620T204000Z
 SUMMARY:Blue Jays @ Tigers
 LOCATION:Comerica Park\, Detroit\, Michigan
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Comerica Park\, Detroit\, Michi
- gan\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial
-  calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ gan\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may 
+ change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894943@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270621
-DTEND;VALUE=DATE:20270622
+DTSTAMP:20261201T033339Z
+DTSTART:20270621T230700Z
+DTEND:20270622T020700Z
 SUMMARY:Giants @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894958@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270622
-DTEND;VALUE=DATE:20270623
+DTSTAMP:20261201T033339Z
+DTSTART:20270622T230700Z
+DTEND:20270623T020700Z
 SUMMARY:Giants @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894972@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270623
-DTEND;VALUE=DATE:20270624
+DTSTAMP:20261201T033339Z
+DTSTART:20270623T190700Z
+DTEND:20270623T220700Z
 SUMMARY:Giants @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401894992@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270625
-DTEND;VALUE=DATE:20270626
+DTSTAMP:20261201T033339Z
+DTSTART:20270625T230700Z
+DTEND:20270626T020700Z
 SUMMARY:Padres @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895007@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270626
-DTEND;VALUE=DATE:20270627
+DTSTAMP:20261201T033339Z
+DTSTART:20270626T190700Z
+DTEND:20270626T220700Z
 SUMMARY:Padres @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895022@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270627
-DTEND;VALUE=DATE:20270628
+DTSTAMP:20261201T033339Z
+DTSTART:20270627T173700Z
+DTEND:20270627T203700Z
 SUMMARY:Padres @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895036@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270629
-DTEND;VALUE=DATE:20270630
+DTSTAMP:20261201T033339Z
+DTSTART:20270629T230700Z
+DTEND:20270630T020700Z
 SUMMARY:Angels @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895051@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270701
+DTSTAMP:20261201T033339Z
+DTSTART:20270630T230700Z
+DTEND:20270701T020700Z
 SUMMARY:Angels @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895066@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270701
-DTEND;VALUE=DATE:20270702
+DTSTAMP:20261201T033339Z
+DTSTART:20270701T190700Z
+DTEND:20270701T220700Z
 SUMMARY:Angels @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895092@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270703T001000Z
 DTEND:20270703T031000Z
 SUMMARY:Blue Jays @ Rockies
@@ -1141,7 +1141,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895107@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270704T001000Z
 DTEND:20270704T031000Z
 SUMMARY:Blue Jays @ Rockies
@@ -1154,7 +1154,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895122@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270704T191000Z
 DTEND:20270704T221000Z
 SUMMARY:Blue Jays @ Rockies
@@ -1167,65 +1167,61 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895127@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270705
-DTEND;VALUE=DATE:20270706
+DTSTAMP:20261201T033339Z
+DTSTART:20270706T014000Z
+DTEND:20270706T044000Z
 SUMMARY:Blue Jays @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895142@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270706
-DTEND;VALUE=DATE:20270707
+DTSTAMP:20261201T033339Z
+DTSTART:20270707T014000Z
+DTEND:20270707T044000Z
 SUMMARY:Blue Jays @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895157@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270707
-DTEND;VALUE=DATE:20270708
+DTSTAMP:20261201T033339Z
+DTSTART:20270708T014000Z
+DTEND:20270708T044000Z
 SUMMARY:Blue Jays @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895171@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270708
-DTEND;VALUE=DATE:20270709
+DTSTAMP:20261201T033339Z
+DTSTART:20270709T014000Z
+DTEND:20270709T044000Z
 SUMMARY:Blue Jays @ Athletics
 LOCATION:Sutter Health Park\, Sacramento\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Sutter Health Park\, Sacramento
- \, California\nDate/time not yet set by the MLB\; this is a placeholder.\n
- Unofficial calendar\; not affiliated with the MLB or ESPN. Times may chang
- e.
-STATUS:TENTATIVE
+ \, California\nUnofficial calendar\; not affiliated with the MLB or ESPN. 
+ Times may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895186@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270709T223800Z
-DTEND:20270710T013800Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270710T013800Z
+DTEND:20270710T043800Z
 SUMMARY:Blue Jays @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -1236,9 +1232,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895202@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART:20270710T230700Z
-DTEND:20270711T020700Z
+DTSTAMP:20261201T033339Z
+DTSTART:20270711T020700Z
+DTEND:20270711T050700Z
 SUMMARY:Blue Jays @ Angels
 LOCATION:Angel Stadium\, Anaheim\, California
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Angel Stadium\, Anaheim\, Calif
@@ -1249,7 +1245,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895217@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270711T200700Z
 DTEND:20270711T230700Z
 SUMMARY:Blue Jays @ Angels
@@ -1262,137 +1258,137 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895224@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270716
-DTEND;VALUE=DATE:20270717
+DTSTAMP:20261201T033339Z
+DTSTART:20270716T230700Z
+DTEND:20270717T020700Z
 SUMMARY:Tigers @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895239@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270717
-DTEND;VALUE=DATE:20270718
+DTSTAMP:20261201T033339Z
+DTSTART:20270717T190700Z
+DTEND:20270717T220700Z
 SUMMARY:Tigers @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895254@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270718
-DTEND;VALUE=DATE:20270719
+DTSTAMP:20261201T033339Z
+DTSTART:20270718T173700Z
+DTEND:20270718T203700Z
 SUMMARY:Tigers @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895265@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270719
-DTEND;VALUE=DATE:20270720
+DTSTAMP:20261201T033339Z
+DTSTART:20270719T230700Z
+DTEND:20270720T020700Z
 SUMMARY:White Sox @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895280@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270720
-DTEND;VALUE=DATE:20270721
+DTSTAMP:20261201T033339Z
+DTSTART:20270720T230700Z
+DTEND:20270721T020700Z
 SUMMARY:White Sox @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895295@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270721
-DTEND;VALUE=DATE:20270722
+DTSTAMP:20261201T033339Z
+DTSTART:20270721T230700Z
+DTEND:20270722T020700Z
 SUMMARY:White Sox @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895311@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270722
-DTEND;VALUE=DATE:20270723
+DTSTAMP:20261201T033339Z
+DTSTART:20270722T190700Z
+DTEND:20270722T220700Z
 SUMMARY:White Sox @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895329@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270723
-DTEND;VALUE=DATE:20270724
+DTSTAMP:20261201T033339Z
+DTSTART:20270723T230700Z
+DTEND:20270724T020700Z
 SUMMARY:Rangers @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895344@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270724
-DTEND;VALUE=DATE:20270725
+DTSTAMP:20261201T033339Z
+DTSTART:20270724T190700Z
+DTEND:20270724T220700Z
 SUMMARY:Rangers @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895359@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270725
-DTEND;VALUE=DATE:20270726
+DTSTAMP:20261201T033339Z
+DTSTART:20270725T173700Z
+DTEND:20270725T203700Z
 SUMMARY:Rangers @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895370@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270726T234000Z
 DTEND:20270727T024000Z
 SUMMARY:Blue Jays @ Twins
@@ -1405,7 +1401,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895385@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270727T234000Z
 DTEND:20270728T024000Z
 SUMMARY:Blue Jays @ Twins
@@ -1418,7 +1414,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895400@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270728T174000Z
 DTEND:20270728T204000Z
 SUMMARY:Blue Jays @ Twins
@@ -1431,7 +1427,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895425@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270730T230500Z
 DTEND:20270731T020500Z
 SUMMARY:Blue Jays @ Yankees
@@ -1444,7 +1440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895440@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270731T173500Z
 DTEND:20270731T203500Z
 SUMMARY:Blue Jays @ Yankees
@@ -1457,7 +1453,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895455@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270801T173500Z
 DTEND:20270801T203500Z
 SUMMARY:Blue Jays @ Yankees
@@ -1470,7 +1466,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895463@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270802T230500Z
 DTEND:20270803T020500Z
 SUMMARY:Blue Jays @ Yankees
@@ -1483,7 +1479,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895478@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270803T223500Z
 DTEND:20270804T013500Z
 SUMMARY:Blue Jays @ Orioles
@@ -1496,7 +1492,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895493@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270804T223500Z
 DTEND:20270805T013500Z
 SUMMARY:Blue Jays @ Orioles
@@ -1509,7 +1505,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895502@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270805T163500Z
 DTEND:20270805T193500Z
 SUMMARY:Blue Jays @ Orioles
@@ -1522,85 +1518,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895504@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270806
-DTEND;VALUE=DATE:20270807
+DTSTAMP:20261201T033339Z
+DTSTART:20270806T230700Z
+DTEND:20270807T020700Z
 SUMMARY:Braves @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895519@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270807
-DTEND;VALUE=DATE:20270808
+DTSTAMP:20261201T033339Z
+DTSTART:20270807T190700Z
+DTEND:20270807T220700Z
 SUMMARY:Braves @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895534@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270808
-DTEND;VALUE=DATE:20270809
+DTSTAMP:20261201T033339Z
+DTSTART:20270808T173700Z
+DTEND:20270808T203700Z
 SUMMARY:Braves @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895574@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270810
-DTEND;VALUE=DATE:20270811
+DTSTAMP:20261201T033339Z
+DTSTART:20270810T230700Z
+DTEND:20270811T020700Z
 SUMMARY:Nationals @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895589@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270811
-DTEND;VALUE=DATE:20270812
+DTSTAMP:20261201T033339Z
+DTSTART:20270811T230700Z
+DTEND:20270812T020700Z
 SUMMARY:Nationals @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895594@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270812
-DTEND;VALUE=DATE:20270813
+DTSTAMP:20261201T033339Z
+DTSTART:20270812T190700Z
+DTEND:20270812T220700Z
 SUMMARY:Nationals @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895609@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Blue Jays @ Guardians
@@ -1613,7 +1609,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895624@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 SUMMARY:Blue Jays @ Guardians
@@ -1626,7 +1622,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895639@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:Blue Jays @ Guardians
@@ -1639,7 +1635,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895651@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270817
 SUMMARY:Blue Jays @ Red Sox
@@ -1652,7 +1648,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895666@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Blue Jays @ Red Sox
@@ -1665,7 +1661,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895681@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Blue Jays @ Red Sox
@@ -1678,7 +1674,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895692@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART:20270819T231000Z
 DTEND:20270820T021000Z
 SUMMARY:Cubs @ Blue Jays (ESPN)
@@ -1692,163 +1688,163 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895707@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270821
-DTEND;VALUE=DATE:20270822
+DTSTAMP:20261201T033339Z
+DTSTART:20270821T190700Z
+DTEND:20270821T220700Z
 SUMMARY:Cubs @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895722@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270822
-DTEND;VALUE=DATE:20270823
+DTSTAMP:20261201T033339Z
+DTSTART:20270822T173700Z
+DTEND:20270822T203700Z
 SUMMARY:Cubs @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895749@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270824
-DTEND;VALUE=DATE:20270825
+DTSTAMP:20261201T033339Z
+DTSTART:20270824T230700Z
+DTEND:20270825T020700Z
 SUMMARY:Royals @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895764@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270825
-DTEND;VALUE=DATE:20270826
+DTSTAMP:20261201T033339Z
+DTSTART:20270825T230700Z
+DTEND:20270826T020700Z
 SUMMARY:Royals @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895777@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270826
-DTEND;VALUE=DATE:20270827
+DTSTAMP:20261201T033339Z
+DTSTART:20270826T230700Z
+DTEND:20270827T020700Z
 SUMMARY:Royals @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895781@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270827
-DTEND;VALUE=DATE:20270828
+DTSTAMP:20261201T033339Z
+DTSTART:20270827T230700Z
+DTEND:20270828T020700Z
 SUMMARY:Orioles @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895796@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270828
-DTEND;VALUE=DATE:20270829
+DTSTAMP:20261201T033339Z
+DTSTART:20270828T190700Z
+DTEND:20270828T220700Z
 SUMMARY:Orioles @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895811@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270829
-DTEND;VALUE=DATE:20270830
+DTSTAMP:20261201T033339Z
+DTSTART:20270829T173700Z
+DTEND:20270829T203700Z
 SUMMARY:Orioles @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895832@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270830
-DTEND;VALUE=DATE:20270831
+DTSTAMP:20261201T033339Z
+DTSTART:20270830T224000Z
+DTEND:20270831T014000Z
 SUMMARY:Blue Jays @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895847@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
+DTSTAMP:20261201T033339Z
+DTSTART:20270831T224000Z
+DTEND:20270901T014000Z
 SUMMARY:Blue Jays @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895862@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270901
-DTEND;VALUE=DATE:20270902
+DTSTAMP:20261201T033339Z
+DTSTART:20270901T224000Z
+DTEND:20270902T014000Z
 SUMMARY:Blue Jays @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895871@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270902
-DTEND;VALUE=DATE:20270903
+DTSTAMP:20261201T033339Z
+DTSTART:20270902T224000Z
+DTEND:20270903T014000Z
 SUMMARY:Blue Jays @ Rays
 LOCATION:Tropicana Field\, St. Petersburg\, Florida
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Tropicana Field\, St. Petersbur
- g\, Florida\nDate/time not yet set by the MLB\; this is a placeholder.\nUn
- official calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ g\, Florida\nUnofficial calendar\; not affiliated with the MLB or ESPN. Ti
+ mes may change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895886@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:Blue Jays @ White Sox
@@ -1861,7 +1857,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895901@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:Blue Jays @ White Sox
@@ -1874,7 +1870,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895916@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Blue Jays @ White Sox
@@ -1887,85 +1883,85 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895917@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270906
-DTEND;VALUE=DATE:20270907
+DTSTAMP:20261201T033339Z
+DTSTART:20270906T190700Z
+DTEND:20270906T220700Z
 SUMMARY:Red Sox @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895932@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270907
-DTEND;VALUE=DATE:20270908
+DTSTAMP:20261201T033339Z
+DTSTART:20270907T230700Z
+DTEND:20270908T020700Z
 SUMMARY:Red Sox @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895947@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270908
-DTEND;VALUE=DATE:20270909
+DTSTAMP:20261201T033339Z
+DTSTART:20270908T230700Z
+DTEND:20270909T020700Z
 SUMMARY:Red Sox @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895969@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
+DTSTAMP:20261201T033339Z
+DTSTART:20270910T230700Z
+DTEND:20270911T020700Z
 SUMMARY:Astros @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895984@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270911
-DTEND;VALUE=DATE:20270912
+DTSTAMP:20261201T033339Z
+DTSTART:20270911T190700Z
+DTEND:20270911T220700Z
 SUMMARY:Astros @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401895999@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270912
-DTEND;VALUE=DATE:20270913
+DTSTAMP:20261201T033339Z
+DTSTART:20270912T173700Z
+DTEND:20270912T203700Z
 SUMMARY:Astros @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896015@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270914
 SUMMARY:Blue Jays @ Dodgers
@@ -1978,7 +1974,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896030@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Blue Jays @ Dodgers
@@ -1991,7 +1987,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896045@mlb-calendars
-DTSTAMP:20261129T210921Z
+DTSTAMP:20261201T033339Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Blue Jays @ Dodgers
@@ -2004,119 +2000,119 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896074@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270917
-DTEND;VALUE=DATE:20270918
+DTSTAMP:20261201T033339Z
+DTSTART:20270918T021000Z
+DTEND:20270918T051000Z
 SUMMARY:Blue Jays @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896089@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270918
-DTEND;VALUE=DATE:20270919
+DTSTAMP:20261201T033339Z
+DTSTART:20270919T014000Z
+DTEND:20270919T044000Z
 SUMMARY:Blue Jays @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896104@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270919
-DTEND;VALUE=DATE:20270920
+DTSTAMP:20261201T033339Z
+DTSTART:20270919T201000Z
+DTEND:20270919T231000Z
 SUMMARY:Blue Jays @ Mariners
 LOCATION:T-Mobile Park\, Seattle\, Washington
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: T-Mobile Park\, Seattle\, Washi
- ngton\nDate/time not yet set by the MLB\; this is a placeholder.\nUnoffici
- al calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ ngton\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times ma
+ y change.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896115@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270921
-DTEND;VALUE=DATE:20270922
+DTSTAMP:20261201T033339Z
+DTSTART:20270921T230700Z
+DTEND:20270922T020700Z
 SUMMARY:Yankees @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896130@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270922
-DTEND;VALUE=DATE:20270923
+DTSTAMP:20261201T033339Z
+DTSTART:20270922T230700Z
+DTEND:20270923T020700Z
 SUMMARY:Yankees @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896143@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270923
-DTEND;VALUE=DATE:20270924
+DTSTAMP:20261201T033339Z
+DTSTART:20270923T230700Z
+DTEND:20270924T020700Z
 SUMMARY:Yankees @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896163@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270924
-DTEND;VALUE=DATE:20270925
+DTSTAMP:20261201T033339Z
+DTSTART:20270924T230700Z
+DTEND:20270925T020700Z
 SUMMARY:Rays @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896178@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270925
-DTEND;VALUE=DATE:20270926
+DTSTAMP:20261201T033339Z
+DTSTART:20270925T190700Z
+DTEND:20270925T220700Z
 SUMMARY:Rays @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401896193@mlb-calendars
-DTSTAMP:20261129T210921Z
-DTSTART;VALUE=DATE:20270926
-DTEND;VALUE=DATE:20270927
+DTSTAMP:20261201T033339Z
+DTSTART:20270926T190700Z
+DTEND:20270926T220700Z
 SUMMARY:Rays @ Blue Jays
 LOCATION:Rogers Centre\, Toronto\, Ontario
 DESCRIPTION:Regular Season\nTV: TBD\nVenue: Rogers Centre\, Toronto\, Ontar
- io\nDate/time not yet set by the MLB\; this is a placeholder.\nUnofficial 
- calendar\; not affiliated with the MLB or ESPN. Times may change.
-STATUS:TENTATIVE
+ io\nUnofficial calendar\; not affiliated with the MLB or ESPN. Times may c
+ hange.
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
